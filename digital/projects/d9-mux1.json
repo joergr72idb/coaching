@@ -1,0 +1,64 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-15T19:00:00.000Z",
+  "wires": [
+    {
+      "from": "vcc1",
+      "to": "ic4-pin16"
+    },
+    {
+      "from": "gnd1",
+      "to": "ic4-pin7"
+    },
+    {
+      "from": "S0",
+      "to": "ic4-pin1"
+    },
+    {
+      "from": "S7_NOT",
+      "to": "ic4-pin2"
+    },
+    {
+      "from": "S1",
+      "to": "ic4-pin4"
+    },
+    {
+      "from": "S7",
+      "to": "ic4-pin5"
+    },
+    {
+      "from": "ic4-pin3",
+      "to": "ic4-pin11"
+    },
+    {
+      "from": "ic4-pin6",
+      "to": "ic4-pin12"
+    },
+    {
+      "from": "ic4-pin10",
+      "to": "D0"
+    },
+    {
+      "from": "S7",
+      "to": "D7"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": false,
+  "description": "Coaching D9, section 2: one-bit multiplexer from three NANDs (IC 4). A = S0, B = S1, select = S7 (S 7 NOT gives the inverse). D0 = S7 ? B : A. D7 shows the select."
+}

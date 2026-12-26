@@ -1,0 +1,116 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-15T17:00:00.000Z",
+  "wires": [
+    {
+      "from": "vcc1",
+      "to": "ic2-pin16"
+    },
+    {
+      "from": "gnd1",
+      "to": "ic2-pin7"
+    },
+    {
+      "from": "vcc2",
+      "to": "ic3-pin16"
+    },
+    {
+      "from": "gnd2",
+      "to": "ic3-pin7"
+    },
+    {
+      "from": "vcc3",
+      "to": "ic1-pin16"
+    },
+    {
+      "from": "gnd3",
+      "to": "ic1-pin7"
+    },
+    {
+      "from": "vcc4",
+      "to": "ic0-pin16"
+    },
+    {
+      "from": "gnd4",
+      "to": "ic0-pin7"
+    },
+    {
+      "from": "S1",
+      "to": "ic2-pin1"
+    },
+    {
+      "from": "S5_NOT",
+      "to": "ic2-pin2"
+    },
+    {
+      "from": "S1",
+      "to": "ic3-pin1"
+    },
+    {
+      "from": "S5",
+      "to": "ic3-pin2"
+    },
+    {
+      "from": "ic3-pin3",
+      "to": "ic1-pin1"
+    },
+    {
+      "from": "ic1-pin2",
+      "to": "ic2-pin4"
+    },
+    {
+      "from": "S0",
+      "to": "ic2-pin5"
+    },
+    {
+      "from": "ic2-pin6",
+      "to": "ic2-pin11"
+    },
+    {
+      "from": "S4_NOT",
+      "to": "ic2-pin12"
+    },
+    {
+      "from": "ic2-pin3",
+      "to": "ic0-pin2"
+    },
+    {
+      "from": "ic2-pin10",
+      "to": "ic0-pin3"
+    },
+    {
+      "from": "ic0-pin1",
+      "to": "ic1-pin3"
+    },
+    {
+      "from": "ic1-pin4",
+      "to": "D0"
+    },
+    {
+      "from": "ic2-pin3",
+      "to": "D6"
+    },
+    {
+      "from": "ic2-pin10",
+      "to": "D7"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": false,
+  "description": "Coaching D8, section 4: 2-bit A > B. A = S1 S0, B = S5 S4. D6 = A1 AND NOT B1 (decided by the high bit), D7 = A1 equals B1 AND A0 AND NOT B0 (decided by the low bit), D0 = A > B = D6 OR D7 (NOR + NOT)."
+}

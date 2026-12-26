@@ -1,0 +1,116 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-15T10:00:00.000Z",
+  "wires": [
+    {
+      "from": "S0",
+      "to": "alu-A0"
+    },
+    {
+      "from": "S1",
+      "to": "alu-A1"
+    },
+    {
+      "from": "S2",
+      "to": "alu-A2"
+    },
+    {
+      "from": "S3",
+      "to": "alu-A3"
+    },
+    {
+      "from": "S4",
+      "to": "alu-B0"
+    },
+    {
+      "from": "S5",
+      "to": "alu-B1"
+    },
+    {
+      "from": "S6",
+      "to": "alu-B2"
+    },
+    {
+      "from": "S7",
+      "to": "alu-B3"
+    },
+    {
+      "from": "alu-F0",
+      "to": "D0"
+    },
+    {
+      "from": "alu-F1",
+      "to": "D1"
+    },
+    {
+      "from": "alu-F2",
+      "to": "D2"
+    },
+    {
+      "from": "alu-F3",
+      "to": "D3"
+    },
+    {
+      "from": "alu-F0",
+      "to": "b7s-1"
+    },
+    {
+      "from": "alu-F1",
+      "to": "b7s-2"
+    },
+    {
+      "from": "alu-F2",
+      "to": "b7s-4"
+    },
+    {
+      "from": "alu-F3",
+      "to": "b7s-8"
+    },
+    {
+      "from": "gnd1",
+      "to": "b7s-E"
+    },
+    {
+      "from": "alu-Cn4",
+      "to": "D4"
+    },
+    {
+      "from": "alu-OVR",
+      "to": "D5"
+    },
+    {
+      "from": "gnd2",
+      "to": "alu-S0"
+    },
+    {
+      "from": "vcc3",
+      "to": "alu-S1"
+    },
+    {
+      "from": "gnd4",
+      "to": "alu-S2"
+    },
+    {
+      "from": "vcc5",
+      "to": "alu-Cn"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": true,
+  "description": "Coaching D5, section 4: ALU 74LS382 subtracting. A = S0-S3, B = S4-S7. S2 S1 S0 = 0 1 0 (A minus B), Cn = 1 (no borrow). F0-F3 on D0-D3 and the display, Cn+4 on D4, OVR on D5."
+}

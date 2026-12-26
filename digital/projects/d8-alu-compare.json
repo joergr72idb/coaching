@@ -1,0 +1,172 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-15T17:00:00.000Z",
+  "wires": [
+    {
+      "from": "vcc1",
+      "to": "ic0-pin16"
+    },
+    {
+      "from": "gnd1",
+      "to": "ic0-pin7"
+    },
+    {
+      "from": "vcc2",
+      "to": "ic2-pin16"
+    },
+    {
+      "from": "gnd2",
+      "to": "ic2-pin7"
+    },
+    {
+      "from": "vcc3",
+      "to": "ic1-pin16"
+    },
+    {
+      "from": "gnd3",
+      "to": "ic1-pin7"
+    },
+    {
+      "from": "S0",
+      "to": "alu-A0"
+    },
+    {
+      "from": "S1",
+      "to": "alu-A1"
+    },
+    {
+      "from": "S2",
+      "to": "alu-A2"
+    },
+    {
+      "from": "S3",
+      "to": "alu-A3"
+    },
+    {
+      "from": "S4",
+      "to": "alu-B0"
+    },
+    {
+      "from": "S5",
+      "to": "alu-B1"
+    },
+    {
+      "from": "S6",
+      "to": "alu-B2"
+    },
+    {
+      "from": "S7",
+      "to": "alu-B3"
+    },
+    {
+      "from": "gnd4",
+      "to": "alu-S0"
+    },
+    {
+      "from": "vcc4",
+      "to": "alu-S1"
+    },
+    {
+      "from": "gnd5",
+      "to": "alu-S2"
+    },
+    {
+      "from": "vcc5",
+      "to": "alu-Cn"
+    },
+    {
+      "from": "alu-F0",
+      "to": "b7s-1"
+    },
+    {
+      "from": "alu-F1",
+      "to": "b7s-2"
+    },
+    {
+      "from": "alu-F2",
+      "to": "b7s-4"
+    },
+    {
+      "from": "alu-F3",
+      "to": "b7s-8"
+    },
+    {
+      "from": "gnd6",
+      "to": "b7s-E"
+    },
+    {
+      "from": "alu-F0",
+      "to": "ic0-pin2"
+    },
+    {
+      "from": "alu-F1",
+      "to": "ic0-pin3"
+    },
+    {
+      "from": "alu-F2",
+      "to": "ic0-pin5"
+    },
+    {
+      "from": "alu-F3",
+      "to": "ic0-pin6"
+    },
+    {
+      "from": "ic0-pin1",
+      "to": "ic2-pin1"
+    },
+    {
+      "from": "ic0-pin4",
+      "to": "ic2-pin2"
+    },
+    {
+      "from": "ic2-pin3",
+      "to": "D0"
+    },
+    {
+      "from": "alu-Cn4",
+      "to": "D1"
+    },
+    {
+      "from": "ic2-pin3",
+      "to": "ic1-pin1"
+    },
+    {
+      "from": "ic1-pin2",
+      "to": "ic2-pin4"
+    },
+    {
+      "from": "alu-Cn4",
+      "to": "ic2-pin5"
+    },
+    {
+      "from": "ic2-pin6",
+      "to": "D2"
+    },
+    {
+      "from": "alu-Cn4",
+      "to": "ic1-pin3"
+    },
+    {
+      "from": "ic1-pin4",
+      "to": "D3"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": false,
+  "description": "Coaching D8, section 5: comparator with the ALU. A = S0-S3, B = S4-S7, ALU fixed on A minus B (S2 S1 S0 = 010, Cn = 1), the difference on the display. D0 = A = B (F = 0), D1 = A >= B (Cn+4), D2 = A > B, D3 = A < B."
+}

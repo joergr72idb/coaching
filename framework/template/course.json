@@ -1,0 +1,13 @@
+{
+  "title": "My course",
+  "tagline": {"en": "a course made with the coaching framework", "de": "ein Kurs mit dem Coaching-Framework"},
+  "docs": [
+    {"name": "INTRO", "file": "INTRO.md", "nav": {"en": "Introduction", "de": "Einführung"}},
+    {"name": "README", "file": "README.md"}
+  ],
+  "groups": [
+    {"key": "lessons", "folder": "lessons", "id": "L\\d+",
+     "title": {"en": "Lessons", "de": "Lektionen"},
+     "hint": {"en": "In order, one a week.", "de": "Der Reihe nach, eine pro Woche."}}
+  ]
+}

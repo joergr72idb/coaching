@@ -1,0 +1,88 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-14T21:00:00.000Z",
+  "wires": [
+    {
+      "from": "vcc1",
+      "to": "ic3-pin16"
+    },
+    {
+      "from": "gnd1",
+      "to": "ic3-pin7"
+    },
+    {
+      "from": "vcc2",
+      "to": "ic4-pin16"
+    },
+    {
+      "from": "gnd2",
+      "to": "ic4-pin7"
+    },
+    {
+      "from": "S0",
+      "to": "ic3-pin1"
+    },
+    {
+      "from": "S1",
+      "to": "ic3-pin2"
+    },
+    {
+      "from": "ic3-pin3",
+      "to": "ic3-pin4"
+    },
+    {
+      "from": "S2",
+      "to": "ic3-pin5"
+    },
+    {
+      "from": "ic3-pin6",
+      "to": "D0"
+    },
+    {
+      "from": "S0",
+      "to": "ic4-pin1"
+    },
+    {
+      "from": "S1",
+      "to": "ic4-pin2"
+    },
+    {
+      "from": "S2",
+      "to": "ic4-pin4"
+    },
+    {
+      "from": "ic3-pin3",
+      "to": "ic4-pin5"
+    },
+    {
+      "from": "ic4-pin3",
+      "to": "ic4-pin11"
+    },
+    {
+      "from": "ic4-pin6",
+      "to": "ic4-pin12"
+    },
+    {
+      "from": "ic4-pin10",
+      "to": "D1"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": true,
+  "description": "Coaching D3, section 3: full adder from 2 XOR (IC 3) and 3 NAND (IC 4). A = S0, B = S1, carry in = S2. D0 = sum, D1 = carry out."
+}

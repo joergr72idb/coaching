@@ -1,0 +1,144 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-15T14:00:00.000Z",
+  "wires": [
+    {
+      "from": "clk-out",
+      "to": "ctr-CKA"
+    },
+    {
+      "from": "ctr-QA",
+      "to": "ctr-CKB"
+    },
+    {
+      "from": "gnd1",
+      "to": "ctr-RO0"
+    },
+    {
+      "from": "gnd2",
+      "to": "ctr-RO1"
+    },
+    {
+      "from": "ctr-QA",
+      "to": "b7s-1"
+    },
+    {
+      "from": "ctr-QB",
+      "to": "b7s-2"
+    },
+    {
+      "from": "ctr-QC",
+      "to": "b7s-4"
+    },
+    {
+      "from": "gnd3",
+      "to": "b7s-8"
+    },
+    {
+      "from": "gnd4",
+      "to": "b7s-E"
+    },
+    {
+      "from": "vcc1",
+      "to": "ic1-pin16"
+    },
+    {
+      "from": "gnd5",
+      "to": "ic1-pin7"
+    },
+    {
+      "from": "vcc2",
+      "to": "ic2-pin16"
+    },
+    {
+      "from": "gnd6",
+      "to": "ic2-pin7"
+    },
+    {
+      "from": "vcc3",
+      "to": "ic4-pin16"
+    },
+    {
+      "from": "gnd7",
+      "to": "ic4-pin7"
+    },
+    {
+      "from": "ctr-QC",
+      "to": "ic1-pin1"
+    },
+    {
+      "from": "ctr-QA",
+      "to": "ic2-pin1"
+    },
+    {
+      "from": "ctr-QB",
+      "to": "ic2-pin2"
+    },
+    {
+      "from": "ctr-QA",
+      "to": "ic4-pin1"
+    },
+    {
+      "from": "ctr-QB",
+      "to": "ic4-pin2"
+    },
+    {
+      "from": "ic4-pin3",
+      "to": "ic2-pin4"
+    },
+    {
+      "from": "ctr-QC",
+      "to": "ic2-pin5"
+    },
+    {
+      "from": "ic1-pin2",
+      "to": "D7"
+    },
+    {
+      "from": "ic2-pin3",
+      "to": "D6"
+    },
+    {
+      "from": "ic2-pin6",
+      "to": "D5"
+    },
+    {
+      "from": "ic1-pin2",
+      "to": "ic2-pin11"
+    },
+    {
+      "from": "ic4-pin3",
+      "to": "ic2-pin12"
+    },
+    {
+      "from": "ic2-pin10",
+      "to": "D0"
+    },
+    {
+      "from": "ic2-pin10",
+      "to": "ic1-pin3"
+    },
+    {
+      "from": "ic1-pin4",
+      "to": "D1"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": false,
+  "description": "Coaching D7, exercise 3: traffic light plus pedestrian light. Pedestrian green (D0) = NOT QC AND NAND(QA, QB) (states 0-2), pedestrian red (D1) = its inverse."
+}

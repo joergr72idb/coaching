@@ -1,0 +1,38 @@
+{
+  "title": "Coaching",
+  "tagline": {"en": "retro computers, from the bits up", "de": "Retro-Computer, von den Bits an"},
+  "launchers": true,
+  "docs": [
+    {"name": "INTRO", "file": "INTRO.md", "nav": {"en": "Introduction", "de": "Einführung"}},
+    {"name": "WHY", "file": "WHY.md", "nav": {"en": "Why retro computers", "de": "Warum Retro-Computer"}},
+    {"name": "STORY", "file": "STORY.md", "nav": {"en": "How it started", "de": "Wie es anfing"}},
+    {"name": "PORTS", "file": "PORTS.md"},
+    {"name": "README", "file": "README.md"},
+    {"name": "FRAMEWORK", "file": "framework/README.md", "nav": {"en": "Your own course", "de": "Ein eigener Kurs"}},
+    {"name": "LESSONS", "file": "framework/LESSONS.md"}
+  ],
+  "groups": [
+    {"key": "basics", "folder": "basics", "id": "B\\d+",
+     "title": {"en": "Basics", "de": "Grundlagen"},
+     "hint": {"en": "Start here, in order.", "de": "Beginnen Sie hier, der Reihe nach."}},
+    {"key": "programming", "folder": "programming", "id": "P\\d+",
+     "title": {"en": "Programming", "de": "Programmieren"},
+     "hint": {"en": "One program three times: BASIC, C, assembly. P1 any time after B5, P3 after B10.",
+              "de": "Ein Programm dreimal: BASIC, C, Assembler. P1 jederzeit nach B5, P3 nach B10."}},
+    {"key": "hands", "folder": "hands", "id": "H\\d+",
+     "title": {"en": "Hands-on", "de": "Praxis"},
+     "hint": {"en": "Real hardware: an Arduino Uno, LEDs, a shift register, two displays. H1 after B1, H4 after H3.",
+              "de": "Echte Hardware: ein Arduino Uno, LEDs, ein Schieberegister, zwei Anzeigen. H1 nach B1, H4 nach H3."}},
+    {"key": "digital", "folder": "digital", "id": "D\\d+",
+     "title": {"en": "Digital lab", "de": "Digitallabor"},
+     "hint": {"en": "Gates and chips wired in the browser, on the DigiTrainer simulator. D1 after B2, then in order; D7 any time after D4, D8 after D5, D9 after D4.",
+              "de": "Gatter und Chips im Browser verdrahtet, auf dem DigiTrainer-Simulator. D1 nach B2, dann der Reihe nach; D7 jederzeit nach D4, D8 nach D5, D9 nach D4."}},
+    {"key": "systems", "folder": "systems", "id": "S\\d+",
+     "title": {"en": "The machines", "de": "Die Rechner"},
+     "hint": {"en": "One lesson per computer - any time after B5.", "de": "Eine Lektion pro Computer - jederzeit nach B5."}},
+    {"key": "units", "folder": "units", "id": "\\d\\d", "order": "readme",
+     "title": {"en": "Project units", "de": "Projekteinheiten"},
+     "hint": {"en": "Sorted in the suggested order: unit 4 first, it keeps instances apart.",
+              "de": "In der empfohlenen Reihenfolge: zuerst Einheit 4, sie hält die Instanzen auseinander."}}
+  ]
+}

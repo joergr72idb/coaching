@@ -1,0 +1,76 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-14T22:00:00.000Z",
+  "wires": [
+    {
+      "from": "ctr-QA",
+      "to": "D0"
+    },
+    {
+      "from": "ctr-QB",
+      "to": "D1"
+    },
+    {
+      "from": "ctr-QC",
+      "to": "D2"
+    },
+    {
+      "from": "ctr-QD",
+      "to": "D3"
+    },
+    {
+      "from": "ctr-QA",
+      "to": "b7s-1"
+    },
+    {
+      "from": "ctr-QB",
+      "to": "b7s-2"
+    },
+    {
+      "from": "ctr-QC",
+      "to": "b7s-4"
+    },
+    {
+      "from": "ctr-QD",
+      "to": "b7s-8"
+    },
+    {
+      "from": "gnd1",
+      "to": "b7s-E"
+    },
+    {
+      "from": "clk-out",
+      "to": "ctr-CKA"
+    },
+    {
+      "from": "ctr-QA",
+      "to": "ctr-CKB"
+    },
+    {
+      "from": "gnd2",
+      "to": "ctr-RO0"
+    },
+    {
+      "from": "gnd3",
+      "to": "ctr-RO1"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": false,
+  "description": "Coaching D4, section 4: 4-bit counter. Clock -> CK A, QA -> CK B, QA-QD on D0-D3 and the display, R0(1) and R0(2) on GND. STOP down: count with the button; STOP up: 1 Hz."
+}

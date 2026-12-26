@@ -1,0 +1,136 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-14T21:00:00.000Z",
+  "wires": [
+    {
+      "from": "vcc1",
+      "to": "ic3-pin16"
+    },
+    {
+      "from": "gnd1",
+      "to": "ic3-pin7"
+    },
+    {
+      "from": "vcc2",
+      "to": "ic2-pin16"
+    },
+    {
+      "from": "gnd2",
+      "to": "ic2-pin7"
+    },
+    {
+      "from": "vcc3",
+      "to": "ic4-pin16"
+    },
+    {
+      "from": "gnd3",
+      "to": "ic4-pin7"
+    },
+    {
+      "from": "S0",
+      "to": "ic3-pin1"
+    },
+    {
+      "from": "S2",
+      "to": "ic3-pin2"
+    },
+    {
+      "from": "ic3-pin3",
+      "to": "D0"
+    },
+    {
+      "from": "ic3-pin3",
+      "to": "b7s-1"
+    },
+    {
+      "from": "S0",
+      "to": "ic2-pin1"
+    },
+    {
+      "from": "S2",
+      "to": "ic2-pin2"
+    },
+    {
+      "from": "S1",
+      "to": "ic3-pin4"
+    },
+    {
+      "from": "S3",
+      "to": "ic3-pin5"
+    },
+    {
+      "from": "ic3-pin6",
+      "to": "ic3-pin11"
+    },
+    {
+      "from": "ic2-pin3",
+      "to": "ic3-pin12"
+    },
+    {
+      "from": "ic3-pin10",
+      "to": "D1"
+    },
+    {
+      "from": "ic3-pin10",
+      "to": "b7s-2"
+    },
+    {
+      "from": "S1",
+      "to": "ic4-pin1"
+    },
+    {
+      "from": "S3",
+      "to": "ic4-pin2"
+    },
+    {
+      "from": "ic2-pin3",
+      "to": "ic4-pin4"
+    },
+    {
+      "from": "ic3-pin6",
+      "to": "ic4-pin5"
+    },
+    {
+      "from": "ic4-pin3",
+      "to": "ic4-pin11"
+    },
+    {
+      "from": "ic4-pin6",
+      "to": "ic4-pin12"
+    },
+    {
+      "from": "ic4-pin10",
+      "to": "D2"
+    },
+    {
+      "from": "ic4-pin10",
+      "to": "b7s-4"
+    },
+    {
+      "from": "gnd4",
+      "to": "b7s-8"
+    },
+    {
+      "from": "gnd5",
+      "to": "b7s-E"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": true,
+  "description": "Coaching D3, section 4: 2-bit adder. A = S1 S0, B = S3 S2. Bit 0: half adder (XOR + AND), bit 1: full adder (2 XOR + 3 NAND). Result on D0-D2 and on the 7-segment display (input 8 and E on GND)."
+}

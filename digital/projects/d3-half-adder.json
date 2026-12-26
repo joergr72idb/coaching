@@ -1,0 +1,64 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-14T21:00:00.000Z",
+  "wires": [
+    {
+      "from": "vcc1",
+      "to": "ic3-pin16"
+    },
+    {
+      "from": "gnd1",
+      "to": "ic3-pin7"
+    },
+    {
+      "from": "vcc2",
+      "to": "ic2-pin16"
+    },
+    {
+      "from": "gnd2",
+      "to": "ic2-pin7"
+    },
+    {
+      "from": "S0",
+      "to": "ic3-pin1"
+    },
+    {
+      "from": "S1",
+      "to": "ic3-pin2"
+    },
+    {
+      "from": "S0",
+      "to": "ic2-pin1"
+    },
+    {
+      "from": "S1",
+      "to": "ic2-pin2"
+    },
+    {
+      "from": "ic3-pin3",
+      "to": "D0"
+    },
+    {
+      "from": "ic2-pin3",
+      "to": "D1"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 0,
+    "switch1": 0,
+    "switch2": 0,
+    "switch3": 0,
+    "switch4": 0,
+    "switch5": 0,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": true,
+  "description": "Coaching D3, section 2: half adder. A = S0, B = S1. D0 = sum (XOR, IC 3), D1 = carry (AND, IC 2)."
+}

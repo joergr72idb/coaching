@@ -1,0 +1,56 @@
+{
+  "format": "digitrainer-projekt",
+  "version": 1,
+  "app": "DigiTrainer v0.70",
+  "board": "tel-digitrainer2",
+  "saved": "2026-12-14T18:00:00.000Z",
+  "wires": [
+    {
+      "from": "S0",
+      "to": "D0"
+    },
+    {
+      "from": "S1",
+      "to": "D1"
+    },
+    {
+      "from": "S2",
+      "to": "D2"
+    },
+    {
+      "from": "S3",
+      "to": "D3"
+    },
+    {
+      "from": "S4",
+      "to": "D4"
+    },
+    {
+      "from": "S5",
+      "to": "D5"
+    },
+    {
+      "from": "S6",
+      "to": "D6"
+    },
+    {
+      "from": "S7",
+      "to": "D7"
+    }
+  ],
+  "switches": {
+    "power": 0,
+    "switch_clk_f": 0,
+    "switch_clk_stop": 0,
+    "switch0": 1,
+    "switch1": 0,
+    "switch2": 1,
+    "switch3": 0,
+    "switch4": 1,
+    "switch5": 1,
+    "switch6": 0,
+    "switch7": 0
+  },
+  "debug": false,
+  "description": "Coaching D1, section 4: S0-S7 wired straight to D0-D7, switches set to 35h (0011 0101). D0 is on the left - read the LEDs right to left."
+}
