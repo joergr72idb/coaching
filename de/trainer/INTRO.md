@@ -63,10 +63,6 @@ mit dem Grund für jede wiedergeben.
   - S1-S8 und B10 haben Start-Knöpfe, die den Emulator öffnen.
   - Die Flaggen schalten zwischen Englisch und Deutsch um.
 - **Die Regeln und ihre Gründe:**
-  - **Nie Port 6502** auf dem PC des Trainers: der eigene Port der BBS. Die Übungen benutzen die
-    Testinstanz auf 6503. Einheit 4 ist die Lektion dahinter.
-  - **Nie der echte MQTT-Broker** (1883): Er schaltet Dinge in einem echten Haus. Einheit 11 hat
-    `tools/fake_broker.py` auf 18830.
   - **Archiv-Images sind nur zum Lesen**: Ein Original-Disk-Image ist vielleicht die letzte Kopie;
     Übungen arbeiten mit Kopien in `sandbox/`.
   - **Übungskopien kommen nach `sandbox/`**, und Übungen schreiben nie `*_results.csv`, die

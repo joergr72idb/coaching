@@ -60,10 +60,6 @@ rules are*.
   - S1-S8 and B10 have start buttons that open the emulator.
   - The flags switch between English and German.
 - **The rules and their reasons:**
-  - **Never port 6502** on the trainer's PC: the BBS's own port. Exercises use the test instance
-    on 6503. Unit 4 is the lesson behind it.
-  - **Never the real MQTT broker** (1883): it switches things in a real house. Unit 11 has
-    `tools/fake_broker.py` on 18830.
   - **Archive images are read only**: an original disk image may be the only copy left; exercises
     work on copies in `sandbox/`.
   - **Practice copies go into `sandbox/`**, and exercises never write `*_results.csv`, the

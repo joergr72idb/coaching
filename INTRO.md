@@ -148,10 +148,6 @@ that you can check every claim yourself: run it, read the bytes, compare.
 
 ## Rules for the exercises
 
-- **Never connect to port 6502 on the trainer's PC**: that's the BBS's own port (it ran there
-  24/7 with real callers until December 2026). Exercises use the test instance on port 6503.
-- **Never send to the real MQTT broker** (port 1883): it controls things in a real house. Unit 11
-  has a pretend broker.
 - **Archive images are read only.** Never change an original disk image; work on a copy in `sandbox/`.
 - **Practice copies go into `sandbox/`** (not in Git); results of real events (`*_results.csv`)
   are never written by exercises.

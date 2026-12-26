@@ -156,11 +156,6 @@ vergleichen.
 
 ## Regeln für die Übungen
 
-- **Verbinden Sie sich nie mit Port 6502 auf dem PC des Trainers**: Das ist der eigene Port der BBS
-  (dort lief sie bis Dezember 2026 rund um die Uhr mit echten Anrufern). Die Übungen benutzen die
-  Testinstanz auf Port 6503.
-- **Senden Sie nie an den echten MQTT-Broker** (Port 1883): Er steuert Dinge in einem echten Haus.
-  Einheit 11 hat einen Schein-Broker.
 - **Archiv-Images werden nur gelesen.** Ändern Sie nie ein Original-Disk-Image; arbeiten Sie mit einer Kopie in `sandbox/`.
 - **Übungskopien kommen nach `sandbox/`** (nicht in Git); Ergebnisse echter Veranstaltungen
   (`*_results.csv`) werden von Übungen nie geschrieben.
