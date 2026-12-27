@@ -187,7 +187,7 @@ echo "$REPOS" | {
     echo "A kit setup stopped: usually it printed a 'sudo apt install ...' line - run that, then"
     echo "run tools/prepare.sh --setup again (finished parts are not built twice)." ;;
   esac
-  command -v ffmpeg >/dev/null || echo "Tip: sudo apt install ffmpeg  (the kits' 'make shot' needs it)"
+  command -v ffmpeg >/dev/null || echo "Tip: sudo apt install ffmpeg  (the Atari kit's 'make shot' needs it)"
 }
 
 if [ $WORKBENCH = 1 ]; then
