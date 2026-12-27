@@ -223,3 +223,8 @@ some over decades:
   the *Commodore 64 Programmer's Reference Guide*, *64 Intern*, the CPC firmware guides, the QL
   *Technical Guide* and the Apple IIe references. They are not in this repository: find them in
   libraries and on archive.org.
+
+## Licence
+
+The course - texts, exercises, the web app, the framework and the tools: MIT (see [LICENSE](LICENSE)).
+The kits, games and other projects it uses have their own licences, each in its repository.

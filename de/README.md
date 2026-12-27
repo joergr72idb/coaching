@@ -229,3 +229,8 @@ Jahrzehnte:
   *De Re Atari*, der *Commodore 64 Programmer's Reference Guide*, *64 Intern*, die Firmware-Handbücher
   des CPC, der *Technical Guide* des QL und die Apple-IIe-Referenzen. Sie sind nicht in diesem
   Repository: Sie finden sie in Bibliotheken und auf archive.org.
+
+## Lizenz
+
+Der Kurs - Texte, Übungen, die Web-App, das Framework und die Werkzeuge: MIT (siehe [LICENSE](LICENSE)).
+Die Kits, Spiele und anderen Projekte, die er benutzt, haben eigene Lizenzen, jeweils in ihrem Repository.
