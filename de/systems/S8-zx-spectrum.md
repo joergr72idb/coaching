@@ -82,7 +82,7 @@ eigenem Flash-ROM und RAM und einem Menü auf der NMI-Taste. Wenn der Spectrum s
 Karte ihren eigenen Speicher unten in den Adressraum ein, wo das ROM liegt. Programme benutzen
 **Sockets** (`socket`, `connect`, `recv`) wie unter Linux. Eine Schicht, die darauf
 die FujiNet-Aufrufe anbietet (`network_open`, `network_read`), sodass Programme, die für FujiNet
-geschrieben sind, auch hier laufen, entsteht gerade (noch nicht öffentlich). Das ZX-Kit
+geschrieben sind, auch hier laufen, entsteht gerade ([fujinet-network-zx-spectrum](https://github.com/joergr72idb/fujinet-network-zx-spectrum)). Das ZX-Kit
 (`development-kit-zx-spectrum-and-spectranet`, öffentlich) baut den C-Compiler z88dk und den Emulator Fuse
 mit einem emulierten Spectranet. In Fuse sind seine Sockets die des PCs.
 

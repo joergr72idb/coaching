@@ -80,8 +80,8 @@ an Ethernet board on the edge connector with a W5100 chip that does TCP/IP itsel
 and RAM, and a menu on the NMI button. When the Spectrum calls it, the card swaps its own memory
 into the bottom of the address space, where the ROM is. Programs use **sockets** (`socket`,
 `connect`, `recv`) as on Linux. A layer that offers the FujiNet calls
-(`network_open`, `network_read`) on top, so programs written for FujiNet run here too, is in the
-works (not public yet).
+(`network_open`, `network_read`) on top, so programs written for FujiNet run here too, is
+[fujinet-network-zx-spectrum](https://github.com/joergr72idb/fujinet-network-zx-spectrum).
 The ZX kit (`development-kit-zx-spectrum-and-spectranet`, public) builds the z88dk C compiler and
 the Fuse emulator with an emulated Spectranet. In Fuse its sockets are the PC's own.
 

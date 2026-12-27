@@ -66,7 +66,7 @@ Kurzform, die man tippen darf.
 
 ## 5. Im Netz
 
-Ein FujiNet für den QL gab es nicht - also baut der Trainer eins (noch nicht öffentlich; der Trainer kann
+Ein FujiNet für den QL gab es nicht - also baut der Trainer eins ([fujinet-ql](https://github.com/joergr72idb/fujinet-ql), kein offizielles FujiNet-Projekt; der Trainer kann
 es zeigen). Eine Platine im ROM-Modulport trägt den Treiber in ihrem ROM; beim Start bindet
 QDOS das Gerät `n1_`-`n8_` und die BASIC-Befehle `FN_INFO`, `FN_GET` und `FN_LINK` ein. Der Modulport
 kann nur gelesen werden, also reisen Bytes zum FujiNet in der *Adresse* eines Lesezugriffs. Im Emulator

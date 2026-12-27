@@ -65,7 +65,7 @@ form you may type.
 
 ## 5. On the network
 
-There was no FujiNet for the QL - so the trainer is building one (not public yet; the trainer can
+There was no FujiNet for the QL - so the trainer is building one ([fujinet-ql](https://github.com/joergr72idb/fujinet-ql), not an official FujiNet project; the trainer can
 show it). A board in the ROM cartridge port carries the driver in its ROM; at boot QDOS links
 the `n1_`-`n8_` device and the BASIC keywords `FN_INFO`, `FN_GET` and `FN_LINK`. The cartridge port
 can only be read, so bytes to FujiNet travel in the *address* of a read. It works in the emulator;

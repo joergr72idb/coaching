@@ -76,7 +76,7 @@ beiden über seine Einstellung umstellen.
 | **8080** | **die Web-App des Kurses / HTTP-Polling von RTB und RGB** | `web/serve.py --port 8090` während eines Spieleabends |
 | **8012** | **PC-Kit / FujiNet für den ST** (beides Webseiten von FujiNet-PC) | nicht beide zugleich |
 | 6800 | Echo-Server von PC-Kit / ZX-Kit | dieselbe Aufgabe; nur ein Problem, wenn beide Tests zugleich laufen |
-| 6510 | Testserver der Spectranet-Schicht (noch nicht öffentlich) / Standard des Remote-Monitors von VICE (C64-Kit, von Hand) | `PORT=` für den ZX-Test |
+| 6510 | Testserver der Spectranet-Schicht (fujinet-network-zx-spectrum) / Standard des Remote-Monitors von VICE (C64-Kit, von Hand) | `PORT=` für den ZX-Test |
 
 Noch eine Falle, die keine Überschneidung ist: `make shot` im C64-Kit lässt FujiNet-PC laufen. Um
 danach den Port zu wechseln, zuerst `make stop`; seit 2026-12-10 sagt `check-ports` des Kits das,
