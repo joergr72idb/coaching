@@ -26,9 +26,9 @@ Answers and own notes go into `notes/` (`notes/B1.md` ... for the basics).
 | [Hands-on](#hands-on-an-arduino-uno-on-the-bench-h1-after-b1-h4-after-h3) | H1-H4 | an Arduino Uno with LEDs, a button, a shift register, a hex display |
 | [Digital lab](#digital-lab-the-digitrainer-in-the-browser-d1-after-b2-then-in-order) | D1-D9 | from wires and gates to an adder, an ALU, a state machine, a comparator and a multiplexer |
 | [The machines](#the-machines-after-b5) | S1-S9 | one lesson per machine: Atari 800XL, C64, CPC 6128, Apple IIe, QL, Atari ST, IBM PC/AT, ZX Spectrum, Amiga |
-| [Units](#plan) | 1-24 | the real projects (1-16), then working like a project team (17-24): sudo, tags, three systems, tests, going public, docs, the workbench, one program on nine machines |
+| [Units](#plan) | 1-25 | the real projects (1-16), then working like a project team (17-25): sudo, tags, three systems, tests, going public, docs, the workbench, one program on nine machines, looking inside a running program |
 
-57 lessons, all in English and German (`de/`), each with a notes template and a trainer sheet.
+58 lessons, all in English and German (`de/`), each with a notes template and a trainer sheet.
 
 ## In the browser
 
@@ -136,9 +136,9 @@ the opening, typical mistakes, and how to tell it landed.
 
 ## Plan
 
-Units 1-16 each take one project apart: how it works, in bytes and in code. Units 17-24 are about the work around
+Units 1-16 each take one project apart: how it works, in bytes and in code. Units 17-25 are about the work around
 the projects - what a setup may do, how versions are tested and published, how docs and tests are written for
-others, and how one program runs on all nine machines. Most of 17-24 use `../retro-workbench` and
+others, how one program runs on all nine machines, and how to find a bug while it runs. Most of 17-25 use `../retro-workbench` and
 `../retro-getting-started`.
 
 | # | Unit | Status |
@@ -165,9 +165,10 @@ others, and how one program runs on all nine machines. Most of 17-24 use `../ret
 | 22 | [Writing docs for strangers](units/22-docs-for-strangers.md) - what readers really do, five rules from the guide's changes after the WSL test, error messages as documentation, finding a real gap, the silent stranger test | new 2026-12-26 |
 | 23 | [The workbench as course environment](units/23-workbench-course-environment.md) - every button is a kit command (`retrokit.json`), a two-machine project by hand, a committed reference as answer key, comparing machines, ignore patterns and what they hide | new 2026-12-26 |
 | 24 | [One program on nine machines](units/24-one-program-nine-machines.md) - the portable core and the machine layer, one project built and shot on all nine, which rules a compiler really enforces, three ways a screen breaks, a fix that keeps to the rule | new 2026-12-26 |
+| 25 | [Inside a running program](units/25-inside-a-running-program.md) - a variable changes and no line changes it: label files, a breakpoint on a write, the same bug visible on the C64 and hidden on the ST, a fix or only a move, the workbench's inspector, a problem report that gives nothing private away | new 2026-12-28 |
 
 Suggested order: 4 first (it keeps instances apart in all the others), then 17 (before running any setup yourself), 1, 16, 2, 13, 14, 15 (the
-kits), 11, 6, 9, 10, 7, 8, 3, 18 (after 3), 19 (after 17 and 18), 20 (after 1 and 18), 21 (after 3 and 18), 22 (after 17), 23 (after 1 and 18), 24 (after 23).
+kits), 11, 6, 9, 10, 7, 8, 3, 18 (after 3), 19 (after 17 and 18), 20 (after 1 and 18), 21 (after 3 and 18), 22 (after 17), 23 (after 1 and 18), 24 (after 23), 25 (after 16 and 23).
 
 More units can be added as questions come up.
 

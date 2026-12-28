@@ -63,6 +63,7 @@ Fakten, die Sie vor der Sitzung parat haben sollten.
 | Einheit 22 Anleitungen für Fremde schreiben | 2 × 90 min | PCs mit diesem Kurs, retro-getting-started und der Workbench; ein PC, der die Workbench starten kann; für Übung 6 ein gebautes Atari-Kit oder die Web-App; Papier | [22](22.md) |
 | Einheit 23 Die Workbench als Kursumgebung | 90 min | PCs mit eingerichtetem C64- und Atari-XL-Kit und dem Workbench-Ordner; VS Code mit der Workbench mindestens am Beamer | [23](23.md) |
 | Einheit 24 Ein Programm auf neun Maschinen | 2 × 90 min | PCs mit möglichst vielen eingerichteten Kits (am besten alle neun; das PC-Kit am Vortag) und dem Workbench-Ordner | [24](24.md) |
+| Einheit 25 Im laufenden Programm | 2 × 90 min | PCs mit eingerichtetem C64-Kit (ab v1.3) und Atari-ST-Kit (ab v1.5) und dem Workbench-Ordner; VS Code mit der Workbench ab 0.1.4 mindestens am Beamer; kariertes Papier | [25](25.md) |
 | Warum Retro-Computer | 60 min (der erste Termin) | der Atari im BASIC; Ihr Handy; *De Re Atari* oder das Profibuch; PCs mit `tools/machine.sh atari` | [WHY](WHY.md) |
 | Einführung | 60 min (erster Tag, nach WHY) | FujiNet, Meatloaf, M4 zum Herumgeben; der Atari läuft; Konten und `tools/prepare.sh` vorher erledigt | [INTRO](INTRO.md) |
 | Geschichte: wie es anfing | 90 min (oder 45 als erster Termin) | der Atari mit FujiNet und Retro Tron Battle; gedruckte Projektkarten; PCs | [STORY](STORY.md) |

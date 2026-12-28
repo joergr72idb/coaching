@@ -27,9 +27,9 @@ Grundlagen).
 | [Praxis](#praxis-ein-arduino-uno-auf-dem-tisch-h1-nach-b1-h4-nach-h3) | H1-H4 | ein Arduino Uno mit LEDs, einem Taster, einem Schieberegister, einer Hex-Anzeige |
 | [Digitallabor](#digitallabor-der-digitrainer-im-browser-d1-nach-b2-dann-der-reihe-nach) | D1-D9 | von Drähten und Gattern zum Addierer, einer ALU, einem Zustandsautomaten, einem Vergleicher und einem Multiplexer |
 | [Die Rechner](#die-rechner-nach-b5) | S1-S9 | eine Lektion pro Rechner: Atari 800XL, C64, CPC 6128, Apple IIe, QL, Atari ST, IBM PC/AT, ZX Spectrum, Amiga |
-| [Einheiten](#plan) | 1-24 | die echten Projekte (1-16), dann Arbeiten wie ein Projektteam (17-24): sudo, Tags, drei Systeme, Tests, Veröffentlichen, Anleitungen, die Workbench, ein Programm auf neun Maschinen |
+| [Einheiten](#plan) | 1-25 | die echten Projekte (1-16), dann Arbeiten wie ein Projektteam (17-25): sudo, Tags, drei Systeme, Tests, Veröffentlichen, Anleitungen, die Workbench, ein Programm auf neun Maschinen, der Blick in ein laufendes Programm |
 
-57 Lektionen, alle auf Englisch und Deutsch (`de/`), jede mit einer Notizvorlage und einem Trainerblatt.
+58 Lektionen, alle auf Englisch und Deutsch (`de/`), jede mit einer Notizvorlage und einem Trainerblatt.
 
 ## Im Browser
 
@@ -142,10 +142,10 @@ ist, der Einstieg, typische Fehler, und woran man merkt, dass es angekommen ist.
 
 ## Plan
 
-Die Einheiten 1-16 nehmen je ein Projekt auseinander: wie es funktioniert, in Bytes und im Code. Die Einheiten 17-24
+Die Einheiten 1-16 nehmen je ein Projekt auseinander: wie es funktioniert, in Bytes und im Code. Die Einheiten 17-25
 handeln von der Arbeit um die Projekte herum - was ein Setup darf, wie Versionen getestet und veröffentlicht werden,
-wie man Anleitungen und Tests für andere schreibt, und wie ein Programm auf allen neun Maschinen läuft. Die meisten
-von 17-24 benutzen `../retro-workbench` und `../retro-getting-started`.
+wie man Anleitungen und Tests für andere schreibt, wie ein Programm auf allen neun Maschinen läuft und wie man einen Fehler findet, während es läuft. Die meisten
+von 17-25 benutzen `../retro-workbench` und `../retro-getting-started`.
 
 | # | Einheit | Stand |
 |---|---|---|
@@ -171,9 +171,10 @@ von 17-24 benutzen `../retro-workbench` und `../retro-getting-started`.
 | 22 | [Anleitungen für Fremde schreiben](units/22-docs-for-strangers.md) - was Leser wirklich tun, fünf Regeln aus den Änderungen der Anleitung nach dem WSL-Test, Fehlermeldungen als Dokumentation, eine echte Lücke finden, der schweigende Fremden-Test | neu 2026-12-26 |
 | 23 | [Die Workbench als Kursumgebung](units/23-workbench-course-environment.md) - jeder Knopf ist ein Kit-Befehl (`retrokit.json`), ein Projekt mit zwei Maschinen von Hand, eine eingecheckte Referenz als Lösungsschlüssel, Maschinen vergleichen, Ignore-Muster und was sie verstecken | neu 2026-12-26 |
 | 24 | [Ein Programm auf neun Maschinen](units/24-one-program-nine-machines.md) - der portable Kern und die Maschinenschicht, ein Projekt auf allen neun gebaut und aufgenommen, welche Regeln ein Compiler wirklich durchsetzt, drei Arten, wie ein Bildschirm kaputtgeht, eine Korrektur, die sich an die Regel hält | neu 2026-12-26 |
+| 25 | [Im laufenden Programm](units/25-inside-a-running-program.md) - eine Variable ändert sich, und keine Zeile ändert sie: Label-Dateien, ein Haltepunkt auf ein Schreiben, derselbe Fehler auf dem C64 sichtbar und auf dem ST versteckt, beheben oder nur verschieben, der Inspektor der Workbench, ein Problembericht, der nichts Privates verrät | neu 2026-12-28 |
 
 Empfohlene Reihenfolge: zuerst 4 (sie hält in allen anderen die Instanzen auseinander), dann 17 (bevor Sie selbst ein Setup starten), 1, 16, 2, 13, 14,
-15 (die Kits), 11, 6, 9, 10, 7, 8, 3, 18 (nach 3), 19 (nach 17 und 18), 20 (nach 1 und 18), 21 (nach 3 und 18), 22 (nach 17), 23 (nach 1 und 18), 24 (nach 23).
+15 (die Kits), 11, 6, 9, 10, 7, 8, 3, 18 (nach 3), 19 (nach 17 und 18), 20 (nach 1 und 18), 21 (nach 3 und 18), 22 (nach 17), 23 (nach 1 und 18), 24 (nach 23), 25 (nach 16 und 23).
 
 Weitere Einheiten kommen dazu, wenn Fragen auftauchen.
 
