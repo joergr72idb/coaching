@@ -43,7 +43,7 @@ hat außerdem eine eigene Webseite (Disketten-Slots, Hosts).
 | PC-Kit (86Box) | BoIP TCP 1987 | 8012 | GDB-Stub 12345 (`make mcp`); Echo-Server 6800 |
 | ZX-Spectrum-Kit | - (Spectranet auf den Sockets des Host) | - | Echo-Server 6800 |
 | Sinclair-QL-Kit | - | - | MCP über einen Unix-Socket |
-| Atari-ST-Kit | - | - | noch kein Netz (STinG ist Schritt 2) |
+| Atari-ST-Kit | - (STinG spricht SLIP über ein serielles pty mit `slipbridge`) | - | Echo-Server 7777 (`make sting-test`) |
 | Projekte des Trainers, die noch nicht öffentlich sind (neue FujiNet-Platinen, Emulator-Player) | BoIP TCP 1985 und 1986, NetIEC TCP 1564, serielle ptys | 8010, 8011, 8012, 8064, 8464 | Testserver 6510, 6801/6802, 6811/6812, 7777-7779; VICE-Monitor 6521 |
 
 Die MCP-Server der Kits für Atari, C64, Apple II, QL, ST und ZX sprechen mit ihrem Emulator über

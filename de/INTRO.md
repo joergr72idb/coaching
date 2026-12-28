@@ -30,7 +30,7 @@ nur ein paar Millionen Mal größer und unter vielen Schichten versteckt. Mehr d
 5. **Die Rechner** (`systems/`, S1-S9): eine Lektion pro Computer - seine Geschichte, seine Chips,
    seine Speicheraufteilung, was ihn besonders macht, und sein BASIC (beim ST: sein Desktop
    und ein Debugger; beim PC/AT: DOS; beim Amiga: eine Shell und sein Debugger-Anschluss) im Emulator (`tools/machine.sh`). Nach B5.
-6. **Projekteinheiten** (`units/`, 1-26): je ein Projekt, zerlegt mit echtem Code, echten Bytes und
+6. **Projekteinheiten** (`units/`, 1-27): je ein Projekt, zerlegt mit echtem Code, echten Bytes und
    Übungen. Jede setzt die Grundlagen voraus.
 7. **Notizen** (`notes/`): eine Datei pro Einheit für Ihre Vorhersagen und Antworten. Schreiben Sie
    die Vorhersage auf, **bevor** Sie etwas starten - genau da passiert das Lernen.

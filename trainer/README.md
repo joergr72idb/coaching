@@ -65,6 +65,7 @@ the session.
 | Unit 24 One program on nine machines | 2 × 90 min | PCs with as many kits set up as possible (all nine best; the PC kit the day before) and the workbench folder | [24](24.md) |
 | Unit 25 Inside a running program | 2 × 90 min | PCs with the C64 kit (v1.3+) and the Atari ST kit (v1.5+) set up and the workbench folder; VS Code with the workbench 0.1.5+ at least at the projector; squared paper | [25](25.md) |
 | Unit 26 A network through a serial cable | 2 × 90 min | PCs with the Atari ST kit (v1.5+) set up, STinG included, and internet; a serial cable to pass around; optional a PortMaster for exercise 7 | [26](26.md) |
+| Unit 27 Seven layers, nine machines | 2 × 90 min | PCs with Quest of the Four and the Atari ST kit set up; cards or sticky notes; the packet of exercise 2 printed, coloured pencils | [27](27.md) |
 | Why retro computers | 60 min (the first session) | the Atari in BASIC; your phone; *De Re Atari* or the Profibuch; PCs with `tools/machine.sh atari` | [WHY](WHY.md) |
 | Introduction | 60 min (first day, after WHY) | FujiNet, Meatloaf, M4 to pass around; the Atari running; accounts and `tools/prepare.sh` done beforehand | [INTRO](INTRO.md) |
 | Story: how it started | 90 min (or 45 as a first session) | the Atari with FujiNet and Retro Tron Battle; printed project cards; PCs | [STORY](STORY.md) |

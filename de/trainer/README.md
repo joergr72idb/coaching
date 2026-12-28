@@ -65,6 +65,7 @@ Fakten, die Sie vor der Sitzung parat haben sollten.
 | Einheit 24 Ein Programm auf neun Maschinen | 2 × 90 min | PCs mit möglichst vielen eingerichteten Kits (am besten alle neun; das PC-Kit am Vortag) und dem Workbench-Ordner | [24](24.md) |
 | Einheit 25 Im laufenden Programm | 2 × 90 min | PCs mit eingerichtetem C64-Kit (ab v1.3) und Atari-ST-Kit (ab v1.5) und dem Workbench-Ordner; VS Code mit der Workbench ab 0.1.5 mindestens am Beamer; kariertes Papier | [25](25.md) |
 | Einheit 26 Ein Netzwerk durch ein serielles Kabel | 2 × 90 min | PCs mit eingerichtetem Atari-ST-Kit (ab v1.5), STinG eingeschlossen, und Internet; ein serielles Kabel zum Herumgeben; freiwillig ein PortMaster für Übung 7 | [26](26.md) |
+| Einheit 27 Sieben Schichten, neun Maschinen | 2 × 90 min | PCs mit Quest of the Four und eingerichtetem Atari-ST-Kit; Karten oder Haftnotizen; das Paket aus Übung 2 ausgedruckt, Buntstifte | [27](27.md) |
 | Warum Retro-Computer | 60 min (der erste Termin) | der Atari im BASIC; Ihr Handy; *De Re Atari* oder das Profibuch; PCs mit `tools/machine.sh atari` | [WHY](WHY.md) |
 | Einführung | 60 min (erster Tag, nach WHY) | FujiNet, Meatloaf, M4 zum Herumgeben; der Atari läuft; Konten und `tools/prepare.sh` vorher erledigt | [INTRO](INTRO.md) |
 | Geschichte: wie es anfing | 90 min (oder 45 als erster Termin) | der Atari mit FujiNet und Retro Tron Battle; gedruckte Projektkarten; PCs | [STORY](STORY.md) |

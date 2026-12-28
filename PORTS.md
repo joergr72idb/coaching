@@ -42,7 +42,7 @@ web page (disk slots, hosts).
 | PC kit (86Box) | BoIP TCP 1987 | 8012 | GDB stub 12345 (`make mcp`); echo server 6800 |
 | ZX Spectrum kit | - (Spectranet on the host's sockets) | - | echo server 6800 |
 | Sinclair QL kit | - | - | MCP over a Unix socket |
-| Atari ST kit | - | - | no network yet (STinG is step 2) |
+| Atari ST kit | - (STinG speaks SLIP over a serial pty to `slipbridge`) | - | echo server 7777 (`make sting-test`) |
 | The trainer's projects that aren't public yet (new FujiNet boards, emulator players) | BoIP TCP 1985 and 1986, NetIEC TCP 1564, serial ptys | 8010, 8011, 8012, 8064, 8464 | test servers 6510, 6801/6802, 6811/6812, 7777-7779; VICE monitor 6521 |
 
 The MCP servers of the Atari, C64, Apple II, QL, ST and ZX kits talk to their emulator over a
