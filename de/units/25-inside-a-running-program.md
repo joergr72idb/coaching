@@ -8,7 +8,7 @@ Inspektor, und am Ende schreiben Sie einen Problembericht, der nichts Privates v
 
 **Wann:** nach B10 (anhalten, Einzelschritt, Register), Einheit 16 (`tools/mcp_talk.py`) und Einheit 23 (das Projekt). Sie
 brauchen das C64-Kit (ab v1.3) und das Atari-ST-Kit (ab v1.5), beide eingerichtet, und `../retro-workbench`. Übung 6 braucht
-VS Code mit der Workbench ab 0.1.4 (`tools/prepare.sh --workbench` holt die neueste). Bleiben Sie für alle Befehle im
+VS Code mit der Workbench ab 0.1.5 (`tools/prepare.sh --workbench` holt die neueste). Bleiben Sie für alle Befehle im
 Kursordner; nur Übung 7 wechselt ihn.
 
 ## Namen, Adressen, und wer die Liste führt
@@ -180,8 +180,8 @@ for m in c64 atari-st; do make -s -C $P/platforms/$m; done
 
 1. Im Menü des Commodore 64: **Open the inspector**, dann **Start emulator**. Nehmen Sie `lives`, `turn` (je 1 Byte) und `bonus`
    (4 Bytes) in **Watch** auf.
-2. **Pause**, ein Haltepunkt auf `hit`, **Continue**. (In dieser Reihenfolge: Der Inspektor achtet nach Continue auf einen Halt.)
-   Klicken Sie in das Fenster des Emulators und drücken Sie eine Taste. Was erscheint von selbst? Drücken Sie **Open** neben
+2. Setzen Sie einen Haltepunkt auf `hit`, während das Programm läuft. Dann klicken Sie in das Fenster des Emulators und drücken
+   eine Taste. Was erscheint von selbst? Drücken Sie **Open** neben
    `hit`: Wohin führt es Sie?
 3. **Continue**, nächste Taste, und so weiter, sechsmal. Ein geänderter Wert bekommt eine Farbe. Bei welchem Halt hat sich `lives`
    geändert? Warum sehen Sie es einen Halt *später* als in Übung 3?

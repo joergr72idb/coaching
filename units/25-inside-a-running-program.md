@@ -8,7 +8,7 @@ the end you write a problem report that gives nothing private away. Answers go i
 
 **When:** after B10 (stop, step, registers), unit 16 (`tools/mcp_talk.py`) and unit 23 (the project). You need the C64
 kit (v1.3 or newer) and the Atari ST kit (v1.5 or newer) set up, and `../retro-workbench`. Exercise 6 needs VS Code with
-the workbench 0.1.4 or newer (`tools/prepare.sh --workbench` fetches the newest). Stay in the course folder for all
+the workbench 0.1.5 or newer (`tools/prepare.sh --workbench` fetches the newest). Stay in the course folder for all
 commands; only exercise 7 changes it.
 
 ## Names, addresses, and who keeps the list
@@ -179,8 +179,7 @@ Open `sandbox/u25/lives` in VS Code with the workbench and trust the folder.
 
 1. In the menu of the Commodore 64: **Open the inspector**, then **Start emulator**. Add `lives`, `turn` (1 byte each) and `bonus`
    (4 bytes) to **Watch**.
-2. **Pause**, add a breakpoint on `hit`, **Continue**. (In this order: the inspector looks out for a stop after Continue.) Click into the
-   emulator's window and press a key. What appears by itself? Press **Open** next to `hit`: where does it take you?
+2. Add a breakpoint on `hit` while the program runs. Then click into the emulator's window and press a key. What appears by itself? Press **Open** next to `hit`: where does it take you?
 3. **Continue**, next key, and so on, six times. A value that changed gets a colour. At which stop has `lives` changed? Why do
    you see it one stop *later* than exercise 3 did?
 4. The inspector's breakpoints wait for a place in the program, not for a write. **Call an MCP tool** in the machine's menu reaches

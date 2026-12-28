@@ -63,7 +63,7 @@ the session.
 | Unit 22 Writing docs for strangers | 2 × 90 min | PCs with this course, retro-getting-started and the workbench; one PC that can start the workbench; for exercise 6 a built Atari kit or the web app; paper | [22](22.md) |
 | Unit 23 The workbench as course environment | 90 min | PCs with the C64 and Atari XL kits set up and the workbench folder; VS Code with the workbench at least at the projector | [23](23.md) |
 | Unit 24 One program on nine machines | 2 × 90 min | PCs with as many kits set up as possible (all nine best; the PC kit the day before) and the workbench folder | [24](24.md) |
-| Unit 25 Inside a running program | 2 × 90 min | PCs with the C64 kit (v1.3+) and the Atari ST kit (v1.5+) set up and the workbench folder; VS Code with the workbench 0.1.4+ at least at the projector; squared paper | [25](25.md) |
+| Unit 25 Inside a running program | 2 × 90 min | PCs with the C64 kit (v1.3+) and the Atari ST kit (v1.5+) set up and the workbench folder; VS Code with the workbench 0.1.5+ at least at the projector; squared paper | [25](25.md) |
 | Why retro computers | 60 min (the first session) | the Atari in BASIC; your phone; *De Re Atari* or the Profibuch; PCs with `tools/machine.sh atari` | [WHY](WHY.md) |
 | Introduction | 60 min (first day, after WHY) | FujiNet, Meatloaf, M4 to pass around; the Atari running; accounts and `tools/prepare.sh` done beforehand | [INTRO](INTRO.md) |
 | Story: how it started | 90 min (or 45 as a first session) | the Atari with FujiNet and Retro Tron Battle; printed project cards; PCs | [STORY](STORY.md) |
