@@ -97,8 +97,8 @@ Der Amiga hat eine serielle Schnittstelle (Paula, ein 25-poliger Stecker). Das A
 (`development-kit-amiga-and-fujinet`, öffentlich) nutzt sie für FujiNet: FujiBus-Pakete gehen über die
 serielle Leitung zu FujiNet-PC, gebaut als RS-232-FujiNet. Im Emulator ist das „Kabel" eine Pipe auf
 dem PC (`tools/ptybridge.py`). Ein echter Amiga bekäme ein echtes serielles Kabel zu einem echten
-FujiNet: dieselben Pakete, ein anderer Draht. Das Kit übersetzt C mit vbcc (unter Linux) oder GCC 6.5
-aus amiga-gcc (unter macOS), mit dem NDK, Commodores Entwickler-Headern.
+FujiNet: dieselben Pakete, ein anderer Draht. Das Kit übersetzt C mit GCC 6.5 aus amiga-gcc
+(vbcc gibt es unter Linux zusätzlich), mit dem NDK, Commodores Entwickler-Headern.
 
 ## 6. Ausprobieren
 

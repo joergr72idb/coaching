@@ -23,7 +23,8 @@ platforms/<maschine>/
 ```
 
 Die Regeln für `core/` stehen oben in `retro_platform.h`. Sie müssen für sieben Compiler gelten: cc65 (Atari, C64,
-Apple), SDCC (CPC), z88dk (ZX), Open Watcom (PC), GCC (ST), vbcc (Amiga) und C68 (QL).
+Apple), SDCC (CPC), z88dk (ZX), Open Watcom (PC), GCC (ST, Amiga), vbcc (Amiga, optional)
+und C68 (QL).
 
 ## Übung 1 - die Regeln lesen (nur lesen)
 

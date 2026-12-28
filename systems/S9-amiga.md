@@ -93,8 +93,8 @@ The Amiga has a serial port (Paula, a 25-pin plug). The Amiga kit
 (`development-kit-amiga-and-fujinet`, public) uses it for FujiNet: FujiBus packets go over the serial
 line to FujiNet-PC, built as an RS-232 FujiNet. In the emulator the "cable" is a pipe on the PC
 (`tools/ptybridge.py`). A real Amiga would take a real serial cable to a real FujiNet: the same
-packets, a different wire. The kit compiles C with vbcc (on Linux) or GCC 6.5 from amiga-gcc (on
-macOS), with the NDK, Commodore's developer headers.
+packets, a different wire. The kit compiles C with GCC 6.5 from amiga-gcc (vbcc is optional on
+Linux), with the NDK, Commodore's developer headers.
 
 ## 6. Try it
 
