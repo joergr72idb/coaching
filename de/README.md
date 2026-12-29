@@ -27,7 +27,7 @@ Grundlagen).
 | [Praxis](#praxis-ein-arduino-uno-auf-dem-tisch-h1-nach-b1-h4-nach-h3) | H1-H4 | ein Arduino Uno mit LEDs, einem Taster, einem Schieberegister, einer Hex-Anzeige |
 | [Digitallabor](#digitallabor-der-digitrainer-im-browser-d1-nach-b2-dann-der-reihe-nach) | D1-D9 | von Drähten und Gattern zum Addierer, einer ALU, einem Zustandsautomaten, einem Vergleicher und einem Multiplexer |
 | [Die Rechner](#die-rechner-nach-b5) | S1-S9 | eine Lektion pro Rechner: Atari 800XL, C64, CPC 6128, Apple IIe, QL, Atari ST, IBM PC/AT, ZX Spectrum, Amiga |
-| [Einheiten](#plan) | 1-27 | die echten Projekte (1-16), dann Arbeiten wie ein Projektteam (17-27): sudo, Tags, drei Systeme, Tests, Veröffentlichen, Anleitungen, die Workbench, ein Programm auf neun Maschinen, der Blick in ein laufendes Programm, ein Netzwerk durch ein serielles Kabel, die OSI-Schichten |
+| [Einheiten](#plan) | 1-28 | die echten Projekte (1-16), dann Arbeiten wie ein Projektteam (17-28): sudo, Tags, drei Systeme, Tests, Veröffentlichen, Anleitungen, die Workbench, ein Programm auf neun Maschinen, der Blick in ein laufendes Programm, ein Netzwerk durch ein serielles Kabel, die OSI-Schichten, Tests, die selbst Tasten drücken |
 
 60 Lektionen, alle auf Englisch und Deutsch (`de/`), jede mit einer Notizvorlage und einem Trainerblatt.
 
@@ -174,9 +174,10 @@ von 17-27 benutzen `../retro-workbench` und `../retro-getting-started`.
 | 25 | [Im laufenden Programm](units/25-inside-a-running-program.md) - eine Variable ändert sich, und keine Zeile ändert sie: Label-Dateien, ein Haltepunkt auf ein Schreiben, derselbe Fehler auf dem C64 sichtbar und auf dem ST versteckt, beheben oder nur verschieben, der Inspektor der Workbench, ein Problembericht, der nichts Privates verrät | neu 2026-12-28 |
 | 26 | [Ein Netzwerk durch ein serielles Kabel](units/26-network-through-a-serial-cable.md) - SLIP von Hand, wer ein beschädigtes Paket bemerkt, ein echter TCP/IP-Stack auf dem emulierten ST, die Rechnung zu einer langsamen Leitung, ein Terminalserver aus den 1990ern und seine Einstellungen, drei echte Fälle mit ihren Irrwegen | neu 2026-12-28 |
 | 27 | [Sieben Schichten, neun Maschinen](units/27-seven-layers-nine-machines.md) - das OSI-Modell mit unseren eigenen Projekten: ein echtes Spielpaket, Umschlag für Umschlag zerlegt, welcher Computer welche Schicht macht, vier echte Fehler von unten nach oben getestet, und wo das Modell nicht passt | neu 2026-12-28 |
+| 28 | [Schreiben Sie einen Test, sehen Sie ihn scheitern, beheben Sie den Fehler](units/28-write-a-test-see-it-fail.md) - der Test vor dem Programm: eine Regel, drei Maschinen, rot auf zweien; ein Test, der zu früh grün ist, eine halbe Reparatur, die nur der ST glaubt, das Programm kaputt machen, um die Tests zu prüfen, rot ohne Fehler, die Testskripte der Workbench | neu 2026-12-29 |
 
 Empfohlene Reihenfolge: zuerst 4 (sie hält in allen anderen die Instanzen auseinander), dann 17 (bevor Sie selbst ein Setup starten), 1, 16, 2, 13, 14,
-15 (die Kits), 11, 6, 9, 10, 7, 8, 3, 18 (nach 3), 19 (nach 17 und 18), 20 (nach 1 und 18), 21 (nach 3 und 18), 22 (nach 17), 23 (nach 1 und 18), 24 (nach 23), 25 (nach 16 und 23), 26 (nach B6 und S6), 27 (nach 7 und 26).
+15 (die Kits), 11, 6, 9, 10, 7, 8, 3, 18 (nach 3), 19 (nach 17 und 18), 20 (nach 1 und 18), 21 (nach 3 und 18), 22 (nach 17), 23 (nach 1 und 18), 24 (nach 23), 25 (nach 16 und 23), 26 (nach B6 und S6), 27 (nach 7 und 26), 28 (nach 20 und 23).
 
 Weitere Einheiten kommen dazu, wenn Fragen auftauchen.
 
@@ -200,6 +201,7 @@ Weitere Einheiten kommen dazu, wenn Fragen auftauchen.
 - Atari-ST-Kit: `../development-kit-atari-st-and-sting`; der ST-Client von Quest of the Four: `../quest-of-the-four/clients/atarist`
 - `tools/fake_broker.py`: ein Schein-MQTT-Broker auf 127.0.0.1:18830 für Einheit 11 (gibt aus, leitet nichts weiter)
 - `tools/mcp_talk.py`: mit dem MCP-Server eines Kits von Hand sprechen und jede JSON-Zeile sehen (Einheit 16)
+- `tools/project_tests.js`: führt die Tests eines Workbench-Projekts im Terminal aus, ohne VS Code (Einheit 28)
 - `tools/make_logo.py`: macht das Logo in `web/static/` aus einem Foto (Pixelgrafik in den 16 Farben des C64; der Rahmen buchstabiert COACHING in Bits)
 - `sandbox/` (nicht in Git): die Übungs-Repositorys aus Einheit 3, Übungskopien der Server von Quest, RTB und RGB (ihre Ergebnisse erreichen nie die echten Dateien)
 - `de/`: die deutschen Übersetzungen, gleiche Pfade und Dateinamen wie das englische Original

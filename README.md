@@ -26,7 +26,7 @@ Answers and own notes go into `notes/` (`notes/B1.md` ... for the basics).
 | [Hands-on](#hands-on-an-arduino-uno-on-the-bench-h1-after-b1-h4-after-h3) | H1-H4 | an Arduino Uno with LEDs, a button, a shift register, a hex display |
 | [Digital lab](#digital-lab-the-digitrainer-in-the-browser-d1-after-b2-then-in-order) | D1-D9 | from wires and gates to an adder, an ALU, a state machine, a comparator and a multiplexer |
 | [The machines](#the-machines-after-b5) | S1-S9 | one lesson per machine: Atari 800XL, C64, CPC 6128, Apple IIe, QL, Atari ST, IBM PC/AT, ZX Spectrum, Amiga |
-| [Units](#plan) | 1-27 | the real projects (1-16), then working like a project team (17-27): sudo, tags, three systems, tests, going public, docs, the workbench, one program on nine machines, looking inside a running program, a network through a serial cable, the OSI layers |
+| [Units](#plan) | 1-28 | the real projects (1-16), then working like a project team (17-28): sudo, tags, three systems, tests, going public, docs, the workbench, one program on nine machines, looking inside a running program, a network through a serial cable, the OSI layers, tests that press the keys |
 
 60 lessons, all in English and German (`de/`), each with a notes template and a trainer sheet.
 
@@ -168,9 +168,10 @@ others, how one program runs on all nine machines, how to find a bug while it ru
 | 25 | [Inside a running program](units/25-inside-a-running-program.md) - a variable changes and no line changes it: label files, a breakpoint on a write, the same bug visible on the C64 and hidden on the ST, a fix or only a move, the workbench's inspector, a problem report that gives nothing private away | new 2026-12-28 |
 | 26 | [A network through a serial cable](units/26-network-through-a-serial-cable.md) - SLIP by hand, who notices a damaged packet, a real TCP/IP stack on the emulated ST, the maths of a slow line, a terminal server from the 1990s and its settings, three real cases with their wrong turns | new 2026-12-28 |
 | 27 | [Seven layers, nine machines](units/27-seven-layers-nine-machines.md) - the OSI model with our own projects: one real game packet taken apart envelope by envelope, which computer does which layer, four real faults tested from the bottom up, and where the model doesn't fit | new 2026-12-28 |
+| 28 | [Write a test, see it fail, fix it](units/28-write-a-test-see-it-fail.md) - the test before the program: one rule, three machines, red on two of them; a test that is green too early, half a fix that only the ST believes, breaking the program to test the tests, red without a bug, the workbench's test scripts | new 2026-12-29 |
 
 Suggested order: 4 first (it keeps instances apart in all the others), then 17 (before running any setup yourself), 1, 16, 2, 13, 14, 15 (the
-kits), 11, 6, 9, 10, 7, 8, 3, 18 (after 3), 19 (after 17 and 18), 20 (after 1 and 18), 21 (after 3 and 18), 22 (after 17), 23 (after 1 and 18), 24 (after 23), 25 (after 16 and 23), 26 (after B6 and S6), 27 (after 7 and 26).
+kits), 11, 6, 9, 10, 7, 8, 3, 18 (after 3), 19 (after 17 and 18), 20 (after 1 and 18), 21 (after 3 and 18), 22 (after 17), 23 (after 1 and 18), 24 (after 23), 25 (after 16 and 23), 26 (after B6 and S6), 27 (after 7 and 26), 28 (after 20 and 23).
 
 More units can be added as questions come up.
 
@@ -196,6 +197,7 @@ More units can be added as questions come up.
 - `tools/make_logo.py`: makes the logo in `web/static/` from a photo (pixel art in the C64's 16 colours; the frame spells COACHING in bits)
 - `tools/webtest.py`: tests the web app end to end in a temporary copy (accounts, every page in both languages, notes, answers, trainer views, start buttons, then an empty course made with the framework) - your own data is never touched; run it after changing anything in `web/`
 - `tools/mcp_talk.py`: talk to a kit's MCP server by hand and see every JSON line (unit 16)
+- `tools/project_tests.js`: runs the tests of a workbench project in the terminal, without VS Code (unit 28)
 - `sandbox/` (not in git): unit 3's practice repositories, practice copies of the Quest, RTB and RGB servers (their results never reach the real files)
 
 ## Thanks
