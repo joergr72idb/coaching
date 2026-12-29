@@ -8,7 +8,7 @@ Sie den Quelltext und die Namen. Hier haben Sie beides nicht: nur ein fertiges P
 `notes/29.md`.
 
 **Wann:** nach B4 (Bytes, Zweierkomplement), B10 (Register, Einzelschritt) und Einheit 25. Sie brauchen das eingerichtete Atari-XL-Kit
-(ab v1.11), `../solder-bugs`, `../retro-workbench` und VS Code mit der Workbench ab 0.1.12
+(ab v1.13), `../solder-bugs`, `../retro-workbench` und VS Code mit der Workbench ab 0.1.13
 (`tools/prepare.sh --workbench` holt alles). Bleiben Sie im Kursordner und in **einem** Terminal: Spätere Übungen benutzen `U`, `xl` und
 `dump`.
 
@@ -18,8 +18,9 @@ Sie den Quelltext und die Namen. Hier haben Sie beides nicht: nur ein fertiges P
 | diesen Moment speichern und zurückkommen | `S` (Diskette, Kassette), `R` (RAM-Disk) | **Freeze**, **Restore** |
 | den Code ansehen | `L` und eine Adresse | der Code unter **Program** |
 | Speicher ändern | `C100<0A` schreibt `$0A` nach `$0100` | **Change** |
+| an anderer Stelle weitermachen | `G` und eine Adresse | **Go here** |
 | finden, wo ein Wert steht | - | **New search**, **Search on** |
-| Wer schreibt dorthin? | - | **Who writes?** |
+| Wer schreibt dorthin? | - | **Who writes?** oder ein Haltepunkt `write:$3A87` |
 
 (Linke Spalte: Anleitung des *Turbo-Freezer XL*, © 1987 Bernhard Engl, ABBUC-Nachdruck von 2004, Seiten 6 und 11. Laut Seite 10 kann sein
 Debugger nicht in das OS-ROM sehen.)
@@ -139,19 +140,24 @@ Neun Leben sind schön, aber sie gehen zu Ende. Besser: Niemand nimmt welche weg
 3. **Zweite Kur.** **Pause**, **Restore** *before the loss* (der entschärfte Befehl ist damit auch wieder da). Der Befehl steht in einem Unterprogramm. Von wo wurde es
    aufgerufen? **Step out** hält *hinter* dem Aufruf an. Ein `JSR` ist drei Bytes lang: Welche Adresse hat er? Tippen Sie sie unter **Program** ein,
    **Show**, und entschärfen Sie den `JSR` mit **Disarm**. Aber Sie sind schon hinter dem Aufruf, und dieses Leben ist verloren. **Continue**.
-4. Lassen Sie bei jeder Kur ein paar Käfer durch, mit mehreren Käfern auf dem Bildschirm. Was macht das Spiel bei der ersten noch, und was macht es bei der
-   zweiten nicht mehr? Eine der beiden Kuren macht das Spiel *leichter*, als Sie wollten. Welche, und warum?
-5. Für `RTS`, `JMP` und `PHA` bietet der Inspector kein **Disarm** an. Wählen Sie einen davon und erklären Sie, was passieren würde.
+4. **Dritte Kur: nur einmal.** **Pause**, **Restore** *before the loss*: Die Maschine steht wieder vor dem Befehl. Drücken Sie **Go here** in der Zeile *darunter*, dann
+   **Continue**. Wie viele Leben kostet dieser Käfer, und wie viele der nächste? In der Liste der Änderungen steht nichts. Warum nicht?
+5. Vergleichen Sie die Kuren, mit mehreren Käfern auf dem Bildschirm. Was macht das Spiel bei der ersten noch, und was macht es bei der zweiten nicht mehr? Eine dieser
+   beiden macht das Spiel *leichter*, als Sie wollten. Welche, und warum? Wann würden Sie die dritte nehmen?
+6. In Schritt 3 brauchten Sie die Adresse hinter dem Aufruf. Warum drücken Sie nicht einfach dort **Go here**, mitten aus dem Unterprogramm heraus? (Denken Sie daran, was der
+   `JSR` auf den Stapel gelegt hat.)
+7. Für `RTS`, `JMP` und `PHA` bietet der Inspector kein **Disarm** an. Wählen Sie einen davon und erklären Sie, was passieren würde.
 
 ## Übung 6 - Feuer ohne Ende
 
 Der Atari meldet den Feuerknopf von Joystick 1 an `$D010` (`TRIG0`): `0` heißt gedrückt, `1` heißt nicht gedrückt (*Das ATARI
 Profibuch*).
 
-1. **Pause**. Unter **Breakpoints**: `read:$D010`, **Add**, **Continue**. Die Maschine hält an einem Befehl an, der den Knopf liest.
-   Sehen Sie sich seine Adresse an. Das Betriebssystem des Atari ist ein ROM ab `$C000`: Ist das hier das Spiel?
-2. **Continue**, bis Sie an einer Adresse unter `$C000` stehen. Bevor Sie **Disarm** drücken: Ein Ladebefehl bringt danach `0`. Was
-   bedeutet `0` hier? Sagen Sie, was passieren wird. Dann **Clear**, **Disarm**, **Continue**.
+1. **Pause**. Unter **Breakpoints**: `read:$D010`, **Add**. Drücken Sie sechsmal **Continue** und schreiben Sie jede Adresse auf, an der die Maschine anhält. Wie viele
+   verschiedene Stellen lesen den Knopf? Das Betriebssystem des Atari ist ein ROM ab `$C000`: Welche davon gehören zum Spiel?
+2. Zwei bleiben übrig. Bevor Sie **Disarm** drücken: Ein Ladebefehl bringt danach `0`. Was bedeutet `0` hier? Sagen Sie, was passieren wird. Dann **Clear**, die erste
+   Stelle mit **Disarm** entschärfen, **Continue**. Nichts? **Pause**, **Undo**, und die andere probieren. (Eine der beiden achtet nur auf den *Moment*, in dem der Knopf
+   gedrückt wird. Warum sieht sie jetzt nie einen?)
 3. Verlieren Sie jetzt alle drei Leben. Der Bildschirm sagt `FIRE OR SPACE: AGAIN`. Probieren Sie beides. Worauf wartet das Programm? Was lernen Sie
    daraus über die Nebenwirkungen eines Cheats?
 4. **Restore** mit einem Freeze, in dem es noch Leben gibt, und dann beide Änderungen: Dauerfeuer und eine Kur aus Übung 5. Jetzt spielt das Spiel fast von selbst. Versuchen Sie,
@@ -203,6 +209,9 @@ Drei Bytes von 7036. So entstanden die „Trainer" der 1980er, die Vorspänne, d
    Zählen nicht den Spielern überlässt.)
 3. Öffnen Sie jetzt `../solder-bugs/core/main.c`. Suchen Sie `lives`, `score` und `level`, die Funktion, die Sie entschärft haben, und die Gründe für die
    Schritte 3 und 4 von Übung 6. Welche Ihrer Vermutungen stimmten?
+4. Versuchen Sie beim Patienten den Haltepunkt `write:lives`: Der Inspector kennt den Namen nicht. Schließen Sie den Emulator, öffnen Sie den Ordner `../solder-bugs` in VS Code, starten Sie dort den Inspector des Atari XL
+   und versuchen Sie dasselbe. Wo hält die Maschine beim Start des Spiels an, wo, wenn ein Käfer durchkommt, und was zeigt die Codeliste jetzt, was sie vorher nicht zeigen konnte? Es ist dasselbe Programm, Byte für Byte.
+   Woher kommen die Namen? Vergleichen Sie die Zeit: Wie lange haben Sie für die Übungen 2 und 3 gebraucht, und wie lange hierfür?
 
 ## Kontrollfragen
 

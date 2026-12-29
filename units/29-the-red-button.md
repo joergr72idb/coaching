@@ -6,8 +6,8 @@ opened its debugger, looked around in the frozen game, changed it, and played on
 kills you. The Retro Workbench has had such a tool since version 0.1.11: the **Investigator**. In unit 25 you had the source and
 the names. Here you have neither: only a finished program, and what you see on the screen. Answers go into `notes/29.md`.
 
-**When:** after B4 (bytes, two's complement), B10 (registers, single step) and unit 25. You need the Atari XL kit (v1.11 or newer)
-set up, `../solder-bugs`, `../retro-workbench`, and VS Code with the workbench 0.1.12 or newer
+**When:** after B4 (bytes, two's complement), B10 (registers, single step) and unit 25. You need the Atari XL kit (v1.13 or newer)
+set up, `../solder-bugs`, `../retro-workbench`, and VS Code with the workbench 0.1.13 or newer
 (`tools/prepare.sh --workbench` fetches all of them). Stay in the course folder and in **one** terminal: later exercises use `U`, `xl` and
 `dump`.
 
@@ -17,8 +17,9 @@ set up, `../solder-bugs`, `../retro-workbench`, and VS Code with the workbench 0
 | save this moment and come back | `S` (disk, tape), `R` (RAM disk) | **Freeze**, **Restore** |
 | look at the code | `L` and an address | the code in **Program** |
 | change memory | `C100<0A` puts `$0A` into `$0100` | **Change** |
+| go on at another place | `G` and an address | **Go here** |
 | find where a value is kept | - | **New search**, **Search on** |
-| who writes there? | - | **Who writes?** |
+| who writes there? | - | **Who writes?**, or a breakpoint `write:$3A87` |
 
 (Left column: the manual of the *Turbo-Freezer XL*, © 1987 Bernhard Engl, ABBUC reprint of 2004, pages 6 and 11. According to page 10 its
 debugger can't look into the OS ROM.)
@@ -138,19 +139,24 @@ Nine lives are nice, but they run out. Better: nobody takes any.
 3. **Second cure.** **Pause**, **Restore** *before the loss* (the disarmed instruction is back as well). The instruction is inside a subroutine. Where was it called from? **Step out** stops *behind* the
    call. A `JSR` is three bytes long: which address does it have? Type it into **Program**, **Show**, and **Disarm** the `JSR`.
    But you're already behind the call, and this life is lost. **Continue**.
-4. Let some bugs through with each cure, with several bugs on the screen. What does the game still do with the first one, and what doesn't it do any
-   more with the second? One of the two cures makes the game *easier* than you wanted. Which, and why?
-5. The inspector offers no **Disarm** for `RTS`, `JMP` and `PHA`. Choose one and explain what would happen.
+4. **Third cure: just once.** **Pause**, **Restore** *before the loss*: the machine stands in front of the instruction again. Press **Go here** on the line *below* it, then
+   **Continue**. How many lives does this bug cost, and how many the next one? Nothing is in the list of changes. Why not?
+5. Compare the cures, with several bugs on the screen. What does the game still do with the first one, and what doesn't it do any more with the second? One of these
+   two makes the game *easier* than you wanted. Which, and why? When would you take the third?
+6. Step 3 needed the address behind the call. Why not simply press **Go here** there, straight from the middle of the subroutine? (Think of what the `JSR` has put on the
+   stack.)
+7. The inspector offers no **Disarm** for `RTS`, `JMP` and `PHA`. Choose one and explain what would happen.
 
 ## Exercise 6 - fire that never ends
 
 The Atari reports the fire button of joystick 1 at `$D010` (`TRIG0`): `0` means pressed, `1` means not pressed (*Das ATARI
 Profibuch*).
 
-1. **Pause**. In **Breakpoints**: `read:$D010`, **Add**, **Continue**. The machine stops at an instruction that reads the
-   button. Look at its address. The Atari's operating system is a ROM from `$C000` up: is this the game?
-2. **Continue** until you stop at an address below `$C000`. Before you press **Disarm**: a load brings `0` afterwards. What does
-   `0` mean here? Say what will happen. Then **Clear**, **Disarm**, **Continue**.
+1. **Pause**. In **Breakpoints**: `read:$D010`, **Add**. Press **Continue** six times and write down each address where the machine stops. How many
+   different places read the button? The Atari's operating system is a ROM from `$C000` up: which of them belong to the game?
+2. Two are left. Before you press **Disarm**: a load brings `0` afterwards. What does `0` mean here? Say what will happen. Then **Clear**, **Disarm** the first one,
+   **Continue**. Nothing? **Pause**, **Undo**, and try the other one. (One of the two only looks for the *moment* in which the button goes down. Why does it
+   never see one now?)
 3. Lose all three lives now. The screen says `FIRE OR SPACE: AGAIN`. Try both. What's the program waiting for? What does this tell you about
    side effects of a cheat?
 4. **Restore** a freeze with lives in it and put in both changes: permanent fire, and a cure from exercise 5. Now the game nearly plays itself. Try to steer with
@@ -201,6 +207,9 @@ Three bytes of 7036. This is how the "trainers" of the 1980s were made, the intr
    leave the counting to the players.)
 3. Now open `../solder-bugs/core/main.c`. Find `lives`, `score` and `level`, the function that you disarmed, and the reasons for steps 3 and
    4 of exercise 6. Which of your guesses were right?
+4. In the patient, try the breakpoint `write:lives`: the inspector doesn't know the name. Close the emulator, open the folder `../solder-bugs` in VS Code, start its Atari XL inspector and try the same there. Where does the
+   machine stop at the start of the game, where when a bug gets through, and what does the code list show now that it couldn't show before? It's the same program, byte for byte. Where do the names come from?
+   Compare the time: how long did exercises 2 and 3 take you, and how long this?
 
 ## Check questions
 
