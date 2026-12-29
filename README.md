@@ -26,9 +26,9 @@ Answers and own notes go into `notes/` (`notes/B1.md` ... for the basics).
 | [Hands-on](#hands-on-an-arduino-uno-on-the-bench-h1-after-b1-h4-after-h3) | H1-H4 | an Arduino Uno with LEDs, a button, a shift register, a hex display |
 | [Digital lab](#digital-lab-the-digitrainer-in-the-browser-d1-after-b2-then-in-order) | D1-D9 | from wires and gates to an adder, an ALU, a state machine, a comparator and a multiplexer |
 | [The machines](#the-machines-after-b5) | S1-S9 | one lesson per machine: Atari 800XL, C64, CPC 6128, Apple IIe, QL, Atari ST, IBM PC/AT, ZX Spectrum, Amiga |
-| [Units](#plan) | 1-28 | the real projects (1-16), then working like a project team (17-28): sudo, tags, three systems, tests, going public, docs, the workbench, one program on nine machines, looking inside a running program, a network through a serial cable, the OSI layers, tests that press the keys |
+| [Units](#plan) | 1-29 | the real projects (1-16), then working like a project team (17-29): sudo, tags, three systems, tests, going public, docs, the workbench, one program on nine machines, looking inside a running program, a network through a serial cable, the OSI layers, tests that press the keys, a program without its source |
 
-60 lessons, all in English and German (`de/`), each with a notes template and a trainer sheet.
+61 lessons, all in English and German (`de/`), each with a notes template and a trainer sheet.
 
 ## In the browser
 
@@ -169,9 +169,10 @@ others, how one program runs on all nine machines, how to find a bug while it ru
 | 26 | [A network through a serial cable](units/26-network-through-a-serial-cable.md) - SLIP by hand, who notices a damaged packet, a real TCP/IP stack on the emulated ST, the maths of a slow line, a terminal server from the 1990s and its settings, three real cases with their wrong turns | new 2026-12-28 |
 | 27 | [Seven layers, nine machines](units/27-seven-layers-nine-machines.md) - the OSI model with our own projects: one real game packet taken apart envelope by envelope, which computer does which layer, four real faults tested from the bottom up, and where the model doesn't fit | new 2026-12-28 |
 | 28 | [Write a test, see it fail, fix it](units/28-write-a-test-see-it-fail.md) - the test before the program: one rule, three machines, red on two of them; a test that is green too early, half a fix that only the ST believes, breaking the program to test the tests, red without a bug, the workbench's test scripts | new 2026-12-29 |
+| 29 | [The red button](units/29-the-red-button.md) - inside a finished program without its source, as with the Turbo-Freezer of 1987: finding the lives by comparing, numbers that aren't stored as shown, switching off one instruction, side effects of a cheat, three changed bytes in the file, what one may do and whom a score server can believe | new 2026-12-29 |
 
 Suggested order: 4 first (it keeps instances apart in all the others), then 17 (before running any setup yourself), 1, 16, 2, 13, 14, 15 (the
-kits), 11, 6, 9, 10, 7, 8, 3, 18 (after 3), 19 (after 17 and 18), 20 (after 1 and 18), 21 (after 3 and 18), 22 (after 17), 23 (after 1 and 18), 24 (after 23), 25 (after 16 and 23), 26 (after B6 and S6), 27 (after 7 and 26), 28 (after 20 and 23).
+kits), 11, 6, 9, 10, 7, 8, 3, 18 (after 3), 19 (after 17 and 18), 20 (after 1 and 18), 21 (after 3 and 18), 22 (after 17), 23 (after 1 and 18), 24 (after 23), 25 (after 16 and 23), 26 (after B6 and S6), 27 (after 7 and 26), 28 (after 20 and 23), 29 (after B10 and 25).
 
 More units can be added as questions come up.
 

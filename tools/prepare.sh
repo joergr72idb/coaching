@@ -29,7 +29,7 @@ OWNER=joergr72idb
 
 # repository            folder next to coaching          what for
 REPOS="
-development-kit-atari-xl-and-fujinet  development-kit-atari-xl-and-fujinet  B10, S1, units 1 2 20 23 24
+development-kit-atari-xl-and-fujinet  development-kit-atari-xl-and-fujinet  B10, S1, units 1 2 20 23 24 29
 development-kit-c64-and-fujinet       development-kit-c64-and-fujinet       S2, units 13 23 24 25 28
 development-kit-cpc-and-m4            development-kit-cpc-and-m4            S3, units 14 17 18 24
 development-kit-apple2-and-fujinet    development-kit-apple2-and-fujinet    S4, units 15 24
@@ -38,7 +38,7 @@ development-kit-atari-st-and-sting    development-kit-atari-st-and-sting    S6, 
 development-kit-pc-and-fujinet        development-kit-pc-and-fujinet        S7, units 21 24
 development-kit-zx-spectrum-and-spectranet development-kit-zx-spectrum-and-spectranet S8, units 24 28
 development-kit-amiga-and-fujinet     development-kit-amiga-and-fujinet     S9, unit 24
-retro-workbench                       retro-workbench                       units 18 19 20 21 22 23 24 25 28
+retro-workbench                       retro-workbench                       units 18 19 20 21 22 23 24 25 28 29
 retro-getting-started                 retro-getting-started                 units 17 18 19 21 22
 atari-fujinet-berlin-blues-bbs        atari-fujinet-berlin-blues-bbs        units 4 6
 cpc-telnet                            cpc-telnet                            unit 6
@@ -47,6 +47,7 @@ neon-grid                             neon-grid                             unit
 retro-tron-battle                     retro-tron-battle                     unit 9
 retro-game-battle                     retro-game-battle                     units 3 10
 atari-xl-mqtt                         atari-xl-mqtt                         unit 11
+solder-bugs                           solder-bugs                           unit 29
 "
 KIT_REPOS="development-kit-atari-xl-and-fujinet development-kit-c64-and-fujinet development-kit-cpc-and-m4 development-kit-apple2-and-fujinet development-kit-ql-and-fujinet development-kit-atari-st-and-sting development-kit-pc-and-fujinet development-kit-zx-spectrum-and-spectranet development-kit-amiga-and-fujinet"
 
