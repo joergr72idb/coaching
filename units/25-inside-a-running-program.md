@@ -1,22 +1,22 @@
 # Unit 25: Inside a running program - finding a bug you can't see in the code
 
 A shot shows *that* a program is wrong. It doesn't show *when* it went wrong, or who did it. For that you stop the
-program while it runs and look at its variables. Since versions 0.1.3 and 0.1.4 the Retro Workbench has an
-**inspector** that does this with your program's own names, on all nine machines. This unit hunts one real kind of bug:
+program while it runs and look at its variables. The Retro Workbench has an
+**inspector** that does this with your program's own names and C lines, on all nine machines. This unit hunts one real kind of bug:
 a variable changes, and no line of the program changes it. You find it by hand first, then with the inspector, and at
 the end you write a problem report that gives nothing private away. Answers go into `notes/25.md`.
 
 **When:** after B10 (stop, step, registers), unit 16 (`tools/mcp_talk.py`) and unit 23 (the project). You need the C64
-kit (v1.3 or newer) and the Atari ST kit (v1.5 or newer) set up, and `../retro-workbench`. Exercise 6 needs VS Code with
-the workbench 0.1.5 or newer (`tools/prepare.sh --workbench` fetches the newest). Stay in the course folder for all
+kit and the Atari ST kit (both v1.8 or newer) set up, and `../retro-workbench`. Exercise 6 needs VS Code with
+the workbench 0.1.10 or newer (`tools/prepare.sh --workbench` fetches the newest). Stay in the course folder for all
 commands; only exercise 7 changes it.
 
 ## Names, addresses, and who keeps the list
 
-The machine knows no `lives`. It knows address `$0E3B`. The linker decided that number, and it can write its list into
+The machine knows no `lives`. It knows address `$112C`. The linker decided that number, and it can write its list into
 a file: a **label file** (`build/NAME.lbl`) or a **map**. With that file a debugger translates both ways: you say
-`lives`, it reads `$0E3B`; it reads `$0840`, you see `hit`. The projects from `make new` write that file at every
-build.
+`lives`, it reads `$112C`; it reads `$0840`, you see `hit`. The projects from `make new` write that file at every
+build, and beside it `build/NAME.lines`: which address belongs to which line of your C source. Exercise 6 uses that one.
 
 ## Exercise 1 - a program that is wrong
 
@@ -179,15 +179,21 @@ Open `sandbox/u25/lives` in VS Code with the workbench and trust the folder.
 
 1. In the menu of the Commodore 64: **Open the inspector**, then **Start emulator**. Add `lives`, `turn` (1 byte each) and `bonus`
    (4 bytes) to **Watch**.
-2. Add a breakpoint on `hit` while the program runs. Then click into the emulator's window and press a key. What appears by itself? Press **Open** next to `hit`: where does it take you?
-3. **Continue**, next key, and so on, six times. A value that changed gets a colour. At which stop has `lives` changed? Why do
-   you see it one stop *later* than exercise 3 did?
-4. The inspector's breakpoints wait for a place in the program, not for a write. **Call an MCP tool** in the machine's menu reaches
-   the other kind: tool `breakpoint`, arguments `{"action": "add", "watch": "write:$0E3B"}` (your address of `lives`).
-5. Close the C64 and open the inspector on the Atari ST. Type `lives`, `turn`, `bonus` and `bonus+4` (2 bytes) into **Watch**, tick
+2. Add a breakpoint on `hit` while the program runs. Then click into the emulator's window and press a key. What appears by
+   itself, and which C line is it? Press **Open** next to `hit`: where does it take you?
+3. **Continue**, next key, until the machine has stopped for the *fifth* time. `lives` is still 3. Now don't press Continue, press
+   **Next line**: once, look, and once more. A value that changed gets a colour. Which C line was marked just before `lives`
+   changed? Exercise 3 needed the assembler code for that answer. And if you had only pressed Continue: at which stop would you
+   have seen it?
+4. Go on with **Next line**: out of `hit`, through `main`, until the marked line is the `while`. Press it once more and wait a few seconds.
+   What does the inspector say, and what is the program doing? Give it what it waits for, in the emulator's window. Then press Next line on
+   the line `hit(9);`. It runs a called function as a whole: so why does it stop inside `hit` here?
+5. The inspector's breakpoints wait for a place in the program, not for a write. **Call an MCP tool** in the machine's menu reaches
+   the other kind: tool `breakpoint`, arguments `{"action": "add", "watch": "write:$112C"}` (your address of `lives`).
+6. Close the C64 and open the inspector on the Atari ST. Type `lives`, `turn`, `bonus` and `bonus+4` (2 bytes) into **Watch**, tick
    **every second**, and press six keys. What does `bonus+4` show? You typed names, no addresses: which work from exercise 4 did the
    inspector do for you?
-6. On the ST a breakpoint on `hit` never stops, although every key is a hit. Ask the compiler why:
+7. On the ST a breakpoint on `hit` never stops, although every key is a hit. Ask the compiler why:
 
 ```sh
 ../development-kit-atari-st-and-sting/opt/cross/bin/m68k-atari-mintelf-gcc -O2 -m68000 -I$P/core -I$P/platforms/atari-st -S -o - $P/core/main.c | grep -E 'jsr|bsr'
@@ -195,6 +201,9 @@ Open `sandbox/u25/lives` in VS Code with the workbench and trust the folder.
 
 These are all the calls in `main.c` after compiling (`(%a2)` and `(%a3)` are `rp_wait_key` and `rp_print`, their addresses
 kept in registers). Which one is missing, and where did its code go?
+
+8. The function is gone, its *lines* are not. In the inspector: remove the breakpoints, add one on `main.c:10`, and press a key.
+   At how many places did the inspector set it? In which function does the machine stop, and what does that say about step 7?
 
 ## Exercise 7 - a report that gives nothing away
 
@@ -241,6 +250,7 @@ unit, in three sentences: what you did, what you expected, what came instead.
 5. "The screen is right on the ST, so the ST version is fine." What do you answer?
 6. A breakpoint never stops. Name two possible reasons that are not "the function isn't needed".
 7. A cleaner takes names and passwords out of a report. Why do you still read it?
+8. **Step**, **Next line** and **Continue**: how far does each one run? Which of them did find the line that changed `lives`?
 
 ## If you get stuck
 

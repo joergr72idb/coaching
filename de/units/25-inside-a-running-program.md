@@ -1,22 +1,23 @@
 # Einheit 25: Im laufenden Programm - einen Fehler finden, den man im Code nicht sieht
 
 Ein Shot zeigt, *dass* ein Programm falsch ist. Er zeigt nicht, *wann* es schiefging oder wer es war. Dafür halten Sie das
-Programm an, während es läuft, und sehen sich seine Variablen an. Seit den Versionen 0.1.3 und 0.1.4 hat die Retro Workbench
-einen **Inspektor**, der das mit den eigenen Namen Ihres Programms tut, auf allen neun Maschinen. Diese Einheit jagt eine echte
+Programm an, während es läuft, und sehen sich seine Variablen an. Die Retro Workbench hat
+einen **Inspektor**, der das mit den eigenen Namen und C-Zeilen Ihres Programms tut, auf allen neun Maschinen. Diese Einheit jagt eine echte
 Art von Fehler: Eine Variable ändert sich, und keine Zeile des Programms ändert sie. Sie finden ihn zuerst von Hand, dann mit dem
 Inspektor, und am Ende schreiben Sie einen Problembericht, der nichts Privates verrät. Antworten kommen in `notes/25.md`.
 
 **Wann:** nach B10 (anhalten, Einzelschritt, Register), Einheit 16 (`tools/mcp_talk.py`) und Einheit 23 (das Projekt). Sie
-brauchen das C64-Kit (ab v1.3) und das Atari-ST-Kit (ab v1.5), beide eingerichtet, und `../retro-workbench`. Übung 6 braucht
-VS Code mit der Workbench ab 0.1.5 (`tools/prepare.sh --workbench` holt die neueste). Bleiben Sie für alle Befehle im
+brauchen das C64-Kit und das Atari-ST-Kit (beide ab v1.8), eingerichtet, und `../retro-workbench`. Übung 6 braucht
+VS Code mit der Workbench ab 0.1.10 (`tools/prepare.sh --workbench` holt die neueste). Bleiben Sie für alle Befehle im
 Kursordner; nur Übung 7 wechselt ihn.
 
 ## Namen, Adressen, und wer die Liste führt
 
-Die Maschine kennt kein `lives`. Sie kennt die Adresse `$0E3B`. Diese Zahl hat der Linker festgelegt, und er kann seine Liste in
+Die Maschine kennt kein `lives`. Sie kennt die Adresse `$112C`. Diese Zahl hat der Linker festgelegt, und er kann seine Liste in
 eine Datei schreiben: eine **Label-Datei** (`build/NAME.lbl`) oder eine **Map**. Mit dieser Datei übersetzt ein Debugger in beide
-Richtungen: Sie sagen `lives`, er liest `$0E3B`; er liest `$0840`, Sie sehen `hit`. Die Projekte aus `make new` schreiben diese
-Datei bei jedem Bauen.
+Richtungen: Sie sagen `lives`, er liest `$112C`; er liest `$0840`, Sie sehen `hit`. Die Projekte aus `make new` schreiben diese
+Datei bei jedem Bauen, und daneben `build/NAME.lines`: welche Adresse zu welcher Zeile Ihres C-Quelltexts gehört. Die braucht
+Übung 6.
 
 ## Übung 1 - ein Programm, das falsch ist
 
@@ -181,17 +182,22 @@ for m in c64 atari-st; do make -s -C $P/platforms/$m; done
 1. Im Menü des Commodore 64: **Open the inspector**, dann **Start emulator**. Nehmen Sie `lives`, `turn` (je 1 Byte) und `bonus`
    (4 Bytes) in **Watch** auf.
 2. Setzen Sie einen Haltepunkt auf `hit`, während das Programm läuft. Dann klicken Sie in das Fenster des Emulators und drücken
-   eine Taste. Was erscheint von selbst? Drücken Sie **Open** neben
-   `hit`: Wohin führt es Sie?
-3. **Continue**, nächste Taste, und so weiter, sechsmal. Ein geänderter Wert bekommt eine Farbe. Bei welchem Halt hat sich `lives`
-   geändert? Warum sehen Sie es einen Halt *später* als in Übung 3?
-4. Die Haltepunkte des Inspektors warten auf eine Stelle im Programm, nicht auf ein Schreiben. **Call an MCP tool** im Menü der
-   Maschine erreicht die andere Art: Werkzeug `breakpoint`, Argumente `{"action": "add", "watch": "write:$0E3B"}` (Ihre Adresse
+   eine Taste. Was erscheint von selbst, und welche C-Zeile ist es? Drücken Sie **Open** neben `hit`: Wohin führt es Sie?
+3. **Continue**, nächste Taste, bis die Maschine zum *fünften* Mal angehalten hat. `lives` ist noch 3. Drücken Sie jetzt nicht
+   Continue, sondern **Next line**: einmal, hinsehen, und noch einmal. Ein geänderter Wert bekommt eine Farbe. Welche C-Zeile war
+   markiert, kurz bevor sich `lives` geändert hat? In Übung 3 brauchten Sie für diese Antwort den Assembler-Code. Und wenn Sie nur
+   Continue gedrückt hätten: Bei welchem Halt hätten Sie es gesehen?
+4. Weiter mit **Next line**: aus `hit` hinaus, durch `main`, bis das `while` die markierte Zeile ist. Drücken Sie noch einmal und warten
+   Sie ein paar Sekunden. Was sagt der Inspektor, und was tut das Programm gerade? Geben Sie ihm im Fenster des Emulators, worauf es
+   wartet. Dann drücken Sie Next line auf der Zeile `hit(9);`. Eine aufgerufene Funktion läuft dabei als Ganzes: Warum hält er
+   hier trotzdem in `hit` an?
+5. Die Haltepunkte des Inspektors warten auf eine Stelle im Programm, nicht auf ein Schreiben. **Call an MCP tool** im Menü der
+   Maschine erreicht die andere Art: Werkzeug `breakpoint`, Argumente `{"action": "add", "watch": "write:$112C"}` (Ihre Adresse
    von `lives`).
-5. Schließen Sie den C64 und öffnen Sie den Inspektor beim Atari ST. Tragen Sie `lives`, `turn`, `bonus` und `bonus+4` (2 Bytes) in
+6. Schließen Sie den C64 und öffnen Sie den Inspektor beim Atari ST. Tragen Sie `lives`, `turn`, `bonus` und `bonus+4` (2 Bytes) in
    **Watch** ein, setzen Sie den Haken bei **every second** und drücken Sie sechs Tasten. Was zeigt `bonus+4`? Sie haben Namen
    getippt, keine Adressen: Welche Arbeit aus Übung 4 hat Ihnen der Inspektor abgenommen?
-6. Auf dem ST hält ein Haltepunkt auf `hit` nie an, obwohl jede Taste ein Treffer ist. Fragen Sie den Compiler, warum:
+7. Auf dem ST hält ein Haltepunkt auf `hit` nie an, obwohl jede Taste ein Treffer ist. Fragen Sie den Compiler, warum:
 
 ```sh
 ../development-kit-atari-st-and-sting/opt/cross/bin/m68k-atari-mintelf-gcc -O2 -m68000 -I$P/core -I$P/platforms/atari-st -S -o - $P/core/main.c | grep -E 'jsr|bsr'
@@ -199,6 +205,10 @@ for m in c64 atari-st; do make -s -C $P/platforms/$m; done
 
 Das sind alle Aufrufe in `main.c` nach dem Übersetzen (`(%a2)` und `(%a3)` sind `rp_wait_key` und `rp_print`, ihre Adressen
 liegen in Registern). Welcher fehlt, und wohin ist sein Code gegangen?
+
+8. Die Funktion ist weg, ihre *Zeilen* sind es nicht. Im Inspektor: Entfernen Sie die Haltepunkte, setzen Sie einen auf `main.c:10` und
+   drücken Sie eine Taste. An wie vielen Stellen hat der Inspektor ihn gesetzt? In welcher Funktion hält die Maschine, und was sagt
+   das über Schritt 7?
 
 ## Übung 7 - ein Bericht, der nichts verrät
 
@@ -246,6 +256,7 @@ dieser Einheit, in drei Sätzen: was Sie getan haben, was Sie erwartet haben, wa
 5. „Auf dem ST stimmt der Bildschirm, also ist die ST-Version in Ordnung." Was antworten Sie?
 6. Ein Haltepunkt hält nie an. Nennen Sie zwei mögliche Gründe, die nicht „die Funktion wird nicht gebraucht" heißen.
 7. Ein Reiniger nimmt Namen und Passwörter aus einem Bericht. Warum lesen Sie ihn trotzdem?
+8. **Step**, **Next line** und **Continue**: Wie weit läuft jeder davon? Welcher hat die Zeile gefunden, die `lives` ändert?
 
 ## Wenn Sie nicht weiterkommen
 

@@ -63,7 +63,7 @@ the session.
 | Unit 22 Writing docs for strangers | 2 × 90 min | PCs with this course, retro-getting-started and the workbench; one PC that can start the workbench; for exercise 6 a built Atari kit or the web app; paper | [22](22.md) |
 | Unit 23 The workbench as course environment | 90 min | PCs with the C64 and Atari XL kits set up and the workbench folder; VS Code with the workbench at least at the projector | [23](23.md) |
 | Unit 24 One program on nine machines | 2 × 90 min | PCs with as many kits set up as possible (all nine best; the PC kit the day before) and the workbench folder | [24](24.md) |
-| Unit 25 Inside a running program | 2 × 90 min | PCs with the C64 kit (v1.3+) and the Atari ST kit (v1.5+) set up and the workbench folder; VS Code with the workbench 0.1.5+ at least at the projector; squared paper | [25](25.md) |
+| Unit 25 Inside a running program | 2 × 90 min | PCs with the C64 kit and the Atari ST kit (both v1.8+) set up and the workbench folder; VS Code with the workbench 0.1.10+ at least at the projector; squared paper | [25](25.md) |
 | Unit 26 A network through a serial cable | 2 × 90 min | PCs with the Atari ST kit (v1.5+) set up, STinG included, and internet; a serial cable to pass around; optional a PortMaster for exercise 7 | [26](26.md) |
 | Unit 27 Seven layers, nine machines | 2 × 90 min | PCs with Quest of the Four and the Atari ST kit set up; cards or sticky notes; the packet of exercise 2 printed, coloured pencils | [27](27.md) |
 | Unit 28 Write a test, see it fail, fix it | 2 × 90 min | PCs with the C64 kit (v1.7+), the ZX Spectrum kit (v1.8+) and the Atari ST kit (v1.7+) set up and the workbench folder; VS Code with the workbench 0.1.7+ at least at the projector; paper for the screens | [28](28.md) |
