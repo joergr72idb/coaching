@@ -68,6 +68,7 @@ the session.
 | Unit 27 Seven layers, nine machines | 2 × 90 min | PCs with Quest of the Four and the Atari ST kit set up; cards or sticky notes; the packet of exercise 2 printed, coloured pencils | [27](27.md) |
 | Unit 28 Write a test, see it fail, fix it | 2 × 90 min | PCs with the C64 kit (v1.7+), the ZX Spectrum kit (v1.8+) and the Atari ST kit (v1.7+) set up and the workbench folder; VS Code with the workbench 0.1.7+ at least at the projector; paper for the screens | [28](28.md) |
 | Unit 29 The red button | 2 × 90 min | PCs with the Atari XL kit (v1.13+) set up, solder-bugs and the workbench folder; VS Code with the workbench 0.1.13+ on every PC; if you have one, a Turbo-Freezer to show | [29](29.md) |
+| Unit 30 The second painter | 2 × 90 min | PCs with the Amiga kit (v1.11+, FS-UAE built again), solder-bugs and the workbench folder; VS Code with the workbench 0.1.14+ on every PC; headphones, a tuner app | [30](30.md) |
 | Why retro computers | 60 min (the first session) | the Atari in BASIC; your phone; *De Re Atari* or the Profibuch; PCs with `tools/machine.sh atari` | [WHY](WHY.md) |
 | Introduction | 60 min (first day, after WHY) | FujiNet, Meatloaf, M4 to pass around; the Atari running; accounts and `tools/prepare.sh` done beforehand | [INTRO](INTRO.md) |
 | Story: how it started | 90 min (or 45 as a first session) | the Atari with FujiNet and Retro Tron Battle; printed project cards; PCs | [STORY](STORY.md) |
