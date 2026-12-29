@@ -97,6 +97,8 @@ sind übrig? Jedes Bild enthält 48 KB: An etwa wie vielen Stellen stünde eine 
 cat > $U/retroworkbench.json <<'END'
 { "retroworkbench": "0.1", "name": "The patient", "machines": { "atari-xl": { "program": "PATIENT.XEX" } } }
 END
+mkdir -p $U/.vscode
+echo '{ "retroWorkbench.kitFolders": ["../../.."] }' > $U/.vscode/settings.json
 ```
 
 Öffnen Sie `sandbox/u29` in VS Code mit der Workbench, vertrauen Sie dem Ordner und öffnen Sie den **Inspector** des Atari XL. **Start

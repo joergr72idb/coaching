@@ -96,6 +96,8 @@ places that are left?
 cat > $U/retroworkbench.json <<'END'
 { "retroworkbench": "0.1", "name": "The patient", "machines": { "atari-xl": { "program": "PATIENT.XEX" } } }
 END
+mkdir -p $U/.vscode
+echo '{ "retroWorkbench.kitFolders": ["../../.."] }' > $U/.vscode/settings.json
 ```
 
 Open `sandbox/u29` in VS Code with the workbench, trust the folder, and open the Atari XL's **inspector**. **Start emulator**. The
