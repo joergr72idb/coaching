@@ -27,9 +27,9 @@ Grundlagen).
 | [Praxis](#praxis-ein-arduino-uno-auf-dem-tisch-h1-nach-b1-h4-nach-h3) | H1-H4 | ein Arduino Uno mit LEDs, einem Taster, einem Schieberegister, einer Hex-Anzeige |
 | [Digitallabor](#digitallabor-der-digitrainer-im-browser-d1-nach-b2-dann-der-reihe-nach) | D1-D9 | von Drähten und Gattern zum Addierer, einer ALU, einem Zustandsautomaten, einem Vergleicher und einem Multiplexer |
 | [Die Rechner](#die-rechner-nach-b5) | S1-S9 | eine Lektion pro Rechner: Atari 800XL, C64, CPC 6128, Apple IIe, QL, Atari ST, IBM PC/AT, ZX Spectrum, Amiga |
-| [Einheiten](#plan) | 1-30 | die echten Projekte (1-16), dann Arbeiten wie ein Projektteam (17-30): sudo, Tags, drei Systeme, Tests, Veröffentlichen, Anleitungen, die Workbench, ein Programm auf neun Maschinen, der Blick in ein laufendes Programm, ein Netzwerk durch ein serielles Kabel, die OSI-Schichten, Tests, die selbst Tasten drücken, ein Programm ohne seinen Quelltext, ein zweiter Prozessor, der Ihr Bild übermalt |
+| [Einheiten](#plan) | 1-31 | die echten Projekte (1-16), dann Arbeiten wie ein Projektteam (17-31): sudo, Tags, drei Systeme, Tests, Veröffentlichen, Anleitungen, die Workbench, ein Programm auf neun Maschinen, der Blick in ein laufendes Programm, ein Netzwerk durch ein serielles Kabel, die OSI-Schichten, Tests, die selbst Tasten drücken, ein Programm ohne seinen Quelltext, ein zweiter Prozessor, der Ihr Bild übermalt, ein Chip, dessen Register man nicht lesen kann |
 
-62 Lektionen, alle auf Englisch und Deutsch (`de/`), jede mit einer Notizvorlage und einem Trainerblatt.
+63 Lektionen, alle auf Englisch und Deutsch (`de/`), jede mit einer Notizvorlage und einem Trainerblatt.
 
 ## Im Browser
 
@@ -177,9 +177,10 @@ von 17-27 benutzen `../retro-workbench` und `../retro-getting-started`.
 | 28 | [Schreiben Sie einen Test, sehen Sie ihn scheitern, beheben Sie den Fehler](units/28-write-a-test-see-it-fail.md) - der Test vor dem Programm: eine Regel, drei Maschinen, rot auf zweien; ein Test, der zu früh grün ist, eine halbe Reparatur, die nur der ST glaubt, das Programm kaputt machen, um die Tests zu prüfen, rot ohne Fehler, die Testskripte der Workbench | neu 2026-12-29 |
 | 29 | [Der rote Knopf](units/29-the-red-button.md) - in einem fertigen Programm ohne seinen Quelltext, wie mit dem Turbo-Freezer von 1987: die Leben durch Vergleichen finden, Zahlen, die anders gespeichert als angezeigt sind, einen einzigen Befehl abschalten, Nebenwirkungen eines Cheats, drei geänderte Bytes in der Datei, was man darf und wem ein Punkteserver glauben kann | neu 2026-12-29 |
 | 30 | [Der zweite Maler](units/30-the-second-painter.md) - das Programm schreibt Rot, und der Amiga bleibt schwarz: wer zuletzt in einen Chip schreibt, der Copper und seine Liste, zwei Bytes, die das Bild dauerhaft ändern, eine Flagge ganz ohne CPU-Zeit, die Reparatur beim Eigentümer des Werts, ein Ton, der eine Oktave zu tief ist | neu 2026-12-30 |
+| 31 | [Das neunte Bit](units/31-the-ninth-bit.md) - ein Glühwürmchen, das nie beim Mond ankommt, und ein Glockenton, der nur einmal erklingt: ein Wert in zwei Registern, eine Reparatur, die ein fremdes Sprite verschiebt, Bilder als Bytes, die Taste, die niemand loslässt, zwei Stimmen aus dem Terminal gespielt, ein Soundchip, den man nicht fragen kann, Schattenregister | neu 2026-12-30 |
 
 Empfohlene Reihenfolge: zuerst 4 (sie hält in allen anderen die Instanzen auseinander), dann 17 (bevor Sie selbst ein Setup starten), 1, 16, 2, 13, 14,
-15 (die Kits), 11, 6, 9, 10, 7, 8, 3, 18 (nach 3), 19 (nach 17 und 18), 20 (nach 1 und 18), 21 (nach 3 und 18), 22 (nach 17), 23 (nach 1 und 18), 24 (nach 23), 25 (nach 16 und 23), 26 (nach B6 und S6), 27 (nach 7 und 26), 28 (nach 20 und 23), 29 (nach B10 und 25), 30 (nach S9 und 25).
+15 (die Kits), 11, 6, 9, 10, 7, 8, 3, 18 (nach 3), 19 (nach 17 und 18), 20 (nach 1 und 18), 21 (nach 3 und 18), 22 (nach 17), 23 (nach 1 und 18), 24 (nach 23), 25 (nach 16 und 23), 26 (nach B6 und S6), 27 (nach 7 und 26), 28 (nach 20 und 23), 29 (nach B10 und 25), 30 (nach S9 und 25), 31 (nach S2 und 25).
 
 Weitere Einheiten kommen dazu, wenn Fragen auftauchen.
 

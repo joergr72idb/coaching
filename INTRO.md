@@ -27,7 +27,7 @@ just a few million times bigger and hidden under many layers. More in [WHY.md](W
    what goes wrong on a real bench, tried safely; then every gate built from the others, an adder, a counter and an ALU; D7 builds a traffic light as a state machine, D8 a comparator and D9 a multiplexer. D1 after B2.
 5. **The machines** (`systems/`, S1-S9): one lesson per computer - its story, its chips, its memory
    map, what makes it special, and its BASIC (or, on the ST, its desktop and a debugger; on the PC/AT, DOS; on the Amiga, a shell and its debugger port) in the emulator (`tools/machine.sh`). After B5.
-6. **Project units** (`units/`, 1-30): one project each, taken apart with real code, real bytes and
+6. **Project units** (`units/`, 1-31): one project each, taken apart with real code, real bytes and
    exercises. Each assumes the basics.
 7. **Notes** (`notes/`): one file per unit for your predictions and answers. Write the prediction
    **before** you run anything - that's where the learning happens.
