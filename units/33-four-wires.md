@@ -61,7 +61,7 @@ python3 sandbox/u33/table.py
 ```
 
 1. Which part of the flash does `flash.sh` **not** write? (There are two.)
-2. The script's comment says "Everything that was on the board is overwritten". Is that right? How would you put it?
+2. Until 2026-12-31 the script's comment said "Everything that was on the board is overwritten". Was that right? How would you put it?
 3. How large may the firmware become before it no longer fits?
 4. Before you flash a board that isn't empty: what do you do first, and why?
 

@@ -61,7 +61,7 @@ python3 sandbox/u33/table.py
 ```
 
 1. Welchen Teil des Flash-Speichers beschreibt `flash.sh` **nicht**? (Es sind zwei.)
-2. Im Kommentar des Skripts steht „Everything that was on the board is overwritten". Stimmt das? Wie würden Sie es schreiben?
+2. Bis zum 31.12.2026 stand im Kommentar des Skripts „Everything that was on the board is overwritten". Stimmte das? Wie würden Sie es schreiben?
 3. Wie groß darf die Firmware werden, bis sie nicht mehr passt?
 4. Bevor Sie eine Platine flashen, die nicht leer ist: Was tun Sie zuerst, und warum?
 
