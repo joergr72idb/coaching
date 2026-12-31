@@ -7,8 +7,8 @@ ein wahres Ergebnis von einem falschen unterscheiden kann. Antworten kommen in `
 **Wann:** nach B6 (HTTP von Hand) und Einheit 7 (das Quest-Protokoll). Sie brauchen die Ordner `../solder-bugs` und für Übung 5 das fertig gebaute Atari-Kit.
 Alles läuft auf Ihrem eigenen PC, in einer Kopie. Bleiben Sie für alle Befehle im Kursordner.
 
-**Die Regel für diese Einheit:** Sie greifen **Ihre eigene Kopie** an, auf `127.0.0.1`, und sonst nichts. Dieselben Befehle gegen den Server anderer Leute können strafbar sein, auch „nur zum
-Ausprobieren", auch wenn die Tür offen steht. Finden Sie irgendwo eine offene Tür, sagen Sie es dem Besitzer.
+**Die Regel für diese Einheit:** Sie greifen **Ihre eigene Kopie** an, auf `127.0.0.1`, und sonst nichts. Dieselben Befehle gegen den Server anderer Leute können strafbar sein, zum
+Beispiel wenn sie dort Daten löschen oder den Betrieb stören. „Nur zum Ausprobieren" ist keine Entschuldigung, und eine offene Tür ist keine Erlaubnis. Finden Sie irgendwo eine offene Tür, sagen Sie es dem Besitzer.
 
 ## Übung 1 - Punkte ohne Spiel
 

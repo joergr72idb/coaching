@@ -7,8 +7,8 @@ can tell a true score from a false one. Answers go into `notes/34.md`.
 **When:** after B6 (HTTP by hand) and unit 7 (the Quest protocol). You need the folders `../solder-bugs` and, for exercise 5, the Atari kit, built.
 Everything runs on your own PC, in a copy. Stay in the course folder for all commands.
 
-**The rule for this unit:** you attack **your own copy**, on `127.0.0.1`, and nothing else. The same commands against somebody else's server can be a crime, also "just to
-try", also when the door is open. If you find an open door somewhere, tell its owner.
+**The rule for this unit:** you attack **your own copy**, on `127.0.0.1`, and nothing else. The same commands against somebody else's server can be a crime, for example
+if they delete data there or disrupt the service. "Just to try" is no excuse, and an open door is no permission. If you find an open door somewhere, tell its owner.
 
 ## Exercise 1 - a score without a game
 
