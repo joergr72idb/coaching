@@ -26,9 +26,9 @@ Answers and own notes go into `notes/` (`notes/B1.md` ... for the basics).
 | [Hands-on](#hands-on-an-arduino-uno-on-the-bench-h1-after-b1-h4-after-h3) | H1-H4 | an Arduino Uno with LEDs, a button, a shift register, a hex display |
 | [Digital lab](#digital-lab-the-digitrainer-in-the-browser-d1-after-b2-then-in-order) | D1-D9 | from wires and gates to an adder, an ALU, a state machine, a comparator and a multiplexer |
 | [The machines](#the-machines-after-b5) | S1-S9 | one lesson per machine: Atari 800XL, C64, CPC 6128, Apple IIe, QL, Atari ST, IBM PC/AT, ZX Spectrum, Amiga |
-| [Units](#plan) | 1-31 | the real projects (1-16), then working like a project team (17-31): sudo, tags, three systems, tests, going public, docs, the workbench, one program on nine machines, looking inside a running program, a network through a serial cable, the OSI layers, tests that press the keys, a program without its source, a second processor that paints over yours, a chip whose registers can't be read |
+| [Units](#plan) | 1-35 | the real projects (1-16), then working like a project team (17-35): sudo, tags, three systems, tests, going public, docs, the workbench, one program on nine machines, looking inside a running program, a network through a serial cable, the OSI layers, tests that press the keys, a program without its source, a second processor that paints over yours, a chip whose registers can't be read, a fault found by measuring, a network adapter built from two boards, a server and its cheats, what "tested" really means |
 
-63 lessons, all in English and German (`de/`), each with a notes template and a trainer sheet.
+68 lessons, all in English and German (`de/`), each with a notes template and a trainer sheet.
 
 ## In the browser
 
@@ -172,9 +172,13 @@ others, how one program runs on all nine machines, how to find a bug while it ru
 | 29 | [The red button](units/29-the-red-button.md) - inside a finished program without its source, as with the Turbo-Freezer of 1987: finding the lives by comparing, numbers that aren't stored as shown, switching off one instruction, side effects of a cheat, three changed bytes in the file, what one may do and whom a score server can believe | new 2026-12-29 |
 | 30 | [The second painter](units/30-the-second-painter.md) - the program writes red and the Amiga stays black: who writes into a chip last, the copper and its list, two bytes that change the picture for good, a flag without any CPU time, the repair at the owner of the value, a tone an octave too low | new 2026-12-30 |
 | 31 | [The ninth bit](units/31-the-ninth-bit.md) - a firefly that never reaches the moon and a chime that sounds only once: a value in two registers, a repair that moves somebody else's sprite, pictures as bytes, the key that nobody lets go, two voices played from the terminal, a sound chip that can't be asked, shadow registers | new 2026-12-30 |
+| 32 | [Junk on the line](units/32-junk-on-the-line.md) - half of all answers fail on a real laptop: bets before the measurement, too many bytes instead of too few, the fault rebuilt in a program, a half repair that passes the test and delivers wrong data without an error, the test that would have found it | new 2026-12-31 |
+| 33 | [Four wires](units/33-four-wires.md) - a serial FujiNet from an ESP32-S3 board and an RS232 module: levels and wires on paper, what the flash tool overwrites and what it doesn't, reading a boot log, onto the Wi-Fi, bring-up at an old PC, the board that started for ever | new 2026-12-31 |
+| 34 | [Never trust the client](units/34-never-trust-the-client.md) - cheating on your own copy of a high score server, then guarding it: valid or true, a robot that throws everybody out, a rule that hits the honest, a secret that isn't one, two walls against foreign HTML, the server as referee | new 2026-12-31 |
+| 35 | [Says who?](units/35-says-who.md) - five kinds of claims in a README, a number that was copied instead of counted, a test for it, "no errors found" in an empty log, two boards mixed up, limits written so that they help | new 2026-12-31 |
 
 Suggested order: 4 first (it keeps instances apart in all the others), then 17 (before running any setup yourself), 1, 16, 2, 13, 14, 15 (the
-kits), 11, 6, 9, 10, 7, 8, 3, 18 (after 3), 19 (after 17 and 18), 20 (after 1 and 18), 21 (after 3 and 18), 22 (after 17), 23 (after 1 and 18), 24 (after 23), 25 (after 16 and 23), 26 (after B6 and S6), 27 (after 7 and 26), 28 (after 20 and 23), 29 (after B10 and 25), 30 (after S9 and 25), 31 (after S2 and 25).
+kits), 11, 6, 9, 10, 7, 8, 3, 18 (after 3), 19 (after 17 and 18), 20 (after 1 and 18), 21 (after 3 and 18), 22 (after 17), 23 (after 1 and 18), 24 (after 23), 25 (after 16 and 23), 26 (after B6 and S6), 27 (after 7 and 26), 28 (after 20 and 23), 29 (after B10 and 25), 30 (after S9 and 25), 31 (after S2 and 25), 32 (after 26), 33 (after B9 and 26, with 32), 34 (after B6 and 7), 35 (after 20 and 22).
 
 More units can be added as questions come up.
 

@@ -70,6 +70,10 @@ Fakten, die Sie vor der Sitzung parat haben sollten.
 | Einheit 29 Der rote Knopf | 2 × 90 min | PCs mit eingerichtetem Atari-XL-Kit (ab v1.13), solder-bugs und dem Workbench-Ordner; VS Code mit der Workbench ab 0.1.13 auf jedem PC; falls vorhanden ein Turbo-Freezer zum Zeigen | [29](29.md) |
 | Einheit 30 Der zweite Maler | 2 × 90 min | PCs mit dem Amiga-Kit (ab v1.11, FS-UAE neu gebaut), solder-bugs und dem Workbench-Ordner; VS Code mit der Workbench ab 0.1.14 auf jedem PC; Kopfhörer, eine Stimm-App | [30](30.md) |
 | Einheit 31 Das neunte Bit | 2 × 90 min | PCs mit eingerichtetem C64-Kit (ab v1.10), solder-bugs und dem Workbench-Ordner; VS Code mit der Workbench ab 0.1.15 auf jedem PC; Kopfhörer, Karopapier; falls vorhanden ein echter C64 | [31](31.md) |
+| Einheit 32 Müll auf der Leitung | 2 × 90 min | PCs mit poorman-fujinet-rs232 neben dem Kurs; die zwei Fotos groß; Karopapier | [32](32.md) |
+| Einheit 33 Vier Drähte | 2 × 90 min + PC-Station | je Gruppe: ESP32-S3-Platine N16R8, MAX3232-Modul, 4 Drähte, USB-Kabel, Multimeter; ein 2,4-GHz-Netz nur dafür; ein PC mit serieller Schnittstelle, Startdiskette | [33](33.md) |
+| Einheit 34 Traue nie dem Client | 2 × 90 min | PCs mit solder-bugs und quest-of-the-four, das Atari-Kit gebaut; das Spiel für den Einstieg; die Regel: nur die eigene Kopie | [34](34.md) |
+| Einheit 35 Wer sagt das? | 90 min | PCs mit dem Kurs als Git-Klon und poorman-fujinet-rs232; die acht Sätze auf Karten; ein eigener falscher Satz | [35](35.md) |
 | Warum Retro-Computer | 60 min (der erste Termin) | der Atari im BASIC; Ihr Handy; *De Re Atari* oder das Profibuch; PCs mit `tools/machine.sh atari` | [WHY](WHY.md) |
 | Einführung | 60 min (erster Tag, nach WHY) | FujiNet, Meatloaf, M4 zum Herumgeben; der Atari läuft; Konten und `tools/prepare.sh` vorher erledigt | [INTRO](INTRO.md) |
 | Geschichte: wie es anfing | 90 min (oder 45 als erster Termin) | der Atari mit FujiNet und Retro Tron Battle; gedruckte Projektkarten; PCs | [STORY](STORY.md) |

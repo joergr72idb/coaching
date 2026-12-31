@@ -27,9 +27,9 @@ Grundlagen).
 | [Praxis](#praxis-ein-arduino-uno-auf-dem-tisch-h1-nach-b1-h4-nach-h3) | H1-H4 | ein Arduino Uno mit LEDs, einem Taster, einem Schieberegister, einer Hex-Anzeige |
 | [Digitallabor](#digitallabor-der-digitrainer-im-browser-d1-nach-b2-dann-der-reihe-nach) | D1-D9 | von Drähten und Gattern zum Addierer, einer ALU, einem Zustandsautomaten, einem Vergleicher und einem Multiplexer |
 | [Die Rechner](#die-rechner-nach-b5) | S1-S9 | eine Lektion pro Rechner: Atari 800XL, C64, CPC 6128, Apple IIe, QL, Atari ST, IBM PC/AT, ZX Spectrum, Amiga |
-| [Einheiten](#plan) | 1-31 | die echten Projekte (1-16), dann Arbeiten wie ein Projektteam (17-31): sudo, Tags, drei Systeme, Tests, Veröffentlichen, Anleitungen, die Workbench, ein Programm auf neun Maschinen, der Blick in ein laufendes Programm, ein Netzwerk durch ein serielles Kabel, die OSI-Schichten, Tests, die selbst Tasten drücken, ein Programm ohne seinen Quelltext, ein zweiter Prozessor, der Ihr Bild übermalt, ein Chip, dessen Register man nicht lesen kann |
+| [Einheiten](#plan) | 1-35 | die echten Projekte (1-16), dann Arbeiten wie ein Projektteam (17-35): sudo, Tags, drei Systeme, Tests, Veröffentlichen, Anleitungen, die Workbench, ein Programm auf neun Maschinen, der Blick in ein laufendes Programm, ein Netzwerk durch ein serielles Kabel, die OSI-Schichten, Tests, die selbst Tasten drücken, ein Programm ohne seinen Quelltext, ein zweiter Prozessor, der Ihr Bild übermalt, ein Chip, dessen Register man nicht lesen kann, ein Fehler, den man durch Messen findet, ein Netzwerkadapter aus zwei Platinen, ein Server und seine Schummler, was „getestet" wirklich heißt |
 
-63 Lektionen, alle auf Englisch und Deutsch (`de/`), jede mit einer Notizvorlage und einem Trainerblatt.
+68 Lektionen, alle auf Englisch und Deutsch (`de/`), jede mit einer Notizvorlage und einem Trainerblatt.
 
 ## Im Browser
 
@@ -178,9 +178,13 @@ von 17-27 benutzen `../retro-workbench` und `../retro-getting-started`.
 | 29 | [Der rote Knopf](units/29-the-red-button.md) - in einem fertigen Programm ohne seinen Quelltext, wie mit dem Turbo-Freezer von 1987: die Leben durch Vergleichen finden, Zahlen, die anders gespeichert als angezeigt sind, einen einzigen Befehl abschalten, Nebenwirkungen eines Cheats, drei geänderte Bytes in der Datei, was man darf und wem ein Punkteserver glauben kann | neu 2026-12-29 |
 | 30 | [Der zweite Maler](units/30-the-second-painter.md) - das Programm schreibt Rot, und der Amiga bleibt schwarz: wer zuletzt in einen Chip schreibt, der Copper und seine Liste, zwei Bytes, die das Bild dauerhaft ändern, eine Flagge ganz ohne CPU-Zeit, die Reparatur beim Eigentümer des Werts, ein Ton, der eine Oktave zu tief ist | neu 2026-12-30 |
 | 31 | [Das neunte Bit](units/31-the-ninth-bit.md) - ein Glühwürmchen, das nie beim Mond ankommt, und ein Glockenton, der nur einmal erklingt: ein Wert in zwei Registern, eine Reparatur, die ein fremdes Sprite verschiebt, Bilder als Bytes, die Taste, die niemand loslässt, zwei Stimmen aus dem Terminal gespielt, ein Soundchip, den man nicht fragen kann, Schattenregister | neu 2026-12-30 |
+| 32 | [Müll auf der Leitung](units/32-junk-on-the-line.md) - die Hälfte aller Antworten geht auf einem echten Notebook schief: Wetten vor der Messung, zu viele statt zu wenige Bytes, der Fehler im Programm nachgebaut, eine halbe Reparatur, die den Test besteht und ohne Fehlermeldung falsche Daten liefert, der Test, der sie gefunden hätte | neu 2026-12-31 |
+| 33 | [Vier Drähte](units/33-four-wires.md) - ein serielles FujiNet aus einer ESP32-S3-Platine und einem RS232-Modul: Pegel und Drähte auf Papier, was das Flash-Werkzeug überschreibt und was nicht, ein Startprotokoll lesen, ins WLAN, Inbetriebnahme an einem alten PC, die Platine, die ewig startete | neu 2026-12-31 |
+| 34 | [Traue nie dem Client](units/34-never-trust-the-client.md) - an der eigenen Kopie eines Bestenlisten-Servers schummeln, dann ihn bewachen: gültig oder wahr, ein Roboter, der alle hinauswirft, eine Regel, die Ehrliche trifft, ein Geheimnis, das keins ist, zwei Mauern gegen fremdes HTML, der Server als Schiedsrichter | neu 2026-12-31 |
+| 35 | [Wer sagt das?](units/35-says-who.md) - fünf Arten von Behauptungen in einem README, eine Zahl, die abgeschrieben statt gezählt wurde, ein Test dafür, „keine Fehler gefunden" in einem leeren Protokoll, zwei verwechselte Platinen, Grenzen, die beim Lesen helfen | neu 2026-12-31 |
 
 Empfohlene Reihenfolge: zuerst 4 (sie hält in allen anderen die Instanzen auseinander), dann 17 (bevor Sie selbst ein Setup starten), 1, 16, 2, 13, 14,
-15 (die Kits), 11, 6, 9, 10, 7, 8, 3, 18 (nach 3), 19 (nach 17 und 18), 20 (nach 1 und 18), 21 (nach 3 und 18), 22 (nach 17), 23 (nach 1 und 18), 24 (nach 23), 25 (nach 16 und 23), 26 (nach B6 und S6), 27 (nach 7 und 26), 28 (nach 20 und 23), 29 (nach B10 und 25), 30 (nach S9 und 25), 31 (nach S2 und 25).
+15 (die Kits), 11, 6, 9, 10, 7, 8, 3, 18 (nach 3), 19 (nach 17 und 18), 20 (nach 1 und 18), 21 (nach 3 und 18), 22 (nach 17), 23 (nach 1 und 18), 24 (nach 23), 25 (nach 16 und 23), 26 (nach B6 und S6), 27 (nach 7 und 26), 28 (nach 20 und 23), 29 (nach B10 und 25), 30 (nach S9 und 25), 31 (nach S2 und 25), 32 (nach 26), 33 (nach B9 und 26, mit 32), 34 (nach B6 und 7), 35 (nach 20 und 22).
 
 Weitere Einheiten kommen dazu, wenn Fragen auftauchen.
 

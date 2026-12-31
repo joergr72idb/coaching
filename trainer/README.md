@@ -70,6 +70,10 @@ the session.
 | Unit 29 The red button | 2 × 90 min | PCs with the Atari XL kit (v1.13+) set up, solder-bugs and the workbench folder; VS Code with the workbench 0.1.13+ on every PC; if you have one, a Turbo-Freezer to show | [29](29.md) |
 | Unit 30 The second painter | 2 × 90 min | PCs with the Amiga kit (v1.11+, FS-UAE built again), solder-bugs and the workbench folder; VS Code with the workbench 0.1.14+ on every PC; headphones, a tuner app | [30](30.md) |
 | Unit 31 The ninth bit | 2 × 90 min | PCs with the C64 kit (v1.10+) set up, solder-bugs and the workbench folder; VS Code with the workbench 0.1.15+ on every PC; headphones, squared paper; a real C64 if you have one | [31](31.md) |
+| Unit 32 Junk on the line | 2 × 90 min | PCs with poorman-fujinet-rs232 next to the course; the two photos large; squared paper | [32](32.md) |
+| Unit 33 Four wires | 2 × 90 min + PC station | per group: ESP32-S3 board N16R8, MAX3232 module, 4 wires, USB cable, multimeter; a 2.4 GHz network just for this; one PC with a serial port, boot floppy | [33](33.md) |
+| Unit 34 Never trust the client | 2 × 90 min | PCs with solder-bugs and quest-of-the-four, the Atari kit built; the game for the opening; the rule: only your own copy | [34](34.md) |
+| Unit 35 Says who? | 90 min | PCs with the course as a git clone and poorman-fujinet-rs232; the eight sentences on cards; a wrong sentence of your own | [35](35.md) |
 | Why retro computers | 60 min (the first session) | the Atari in BASIC; your phone; *De Re Atari* or the Profibuch; PCs with `tools/machine.sh atari` | [WHY](WHY.md) |
 | Introduction | 60 min (first day, after WHY) | FujiNet, Meatloaf, M4 to pass around; the Atari running; accounts and `tools/prepare.sh` done beforehand | [INTRO](INTRO.md) |
 | Story: how it started | 90 min (or 45 as a first session) | the Atari with FujiNet and Retro Tron Battle; printed project cards; PCs | [STORY](STORY.md) |
