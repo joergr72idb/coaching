@@ -6,7 +6,11 @@
 #                                PC kit's Open Watcom alone about an hour)
 #   tools/prepare.sh --workbench also VS Code with the Retro Workbench (get-workbench.sh)
 #   tools/prepare.sh --desktop   also put a "Coaching" starter into the application menu
+#   tools/prepare.sh --projects  also what the projects need themselves (NEON GRID's Python environment); part of --setup
 #   tools/prepare.sh --list      only show the repositories and where they go
+#
+#   KITS="c64 atari-xl" tools/prepare.sh ...   only these kits, not all nine: atari-xl c64 cpc apple2 ql atari-st pc
+#                                zx-spectrum amiga. KITS= (empty): no kit, the ones you have stay as they are.
 #
 # The kits and the workbench come the same way as for everyone else, with the scripts of
 # retro-getting-started (cloned first): get-kits.sh puts each kit at its newest tag (a tested
@@ -52,13 +56,24 @@ poorman-fujinet-rs232                 poorman-fujinet-rs232                 unit
 "
 KIT_REPOS="development-kit-atari-xl-and-fujinet development-kit-c64-and-fujinet development-kit-cpc-and-m4 development-kit-apple2-and-fujinet development-kit-ql-and-fujinet development-kit-atari-st-and-sting development-kit-pc-and-fujinet development-kit-zx-spectrum-and-spectranet development-kit-amiga-and-fujinet"
 
+if [ -n "${KITS+set}" ]; then          # only the chosen ones
+  ALL_KITS=$KIT_REPOS; KIT_REPOS=
+  for k in $KITS; do
+    hit=
+    for r in $ALL_KITS; do case "$r" in "$k"|development-kit-"$k"-and-*) hit=$r ;; esac; done
+    if [ -n "$hit" ]; then KIT_REPOS="$KIT_REPOS $hit"
+    elif [ "$k" = ti99-4a ]; then echo "note: the course has no lesson for the TI-99/4A yet, its kit is left to get-kits.sh"
+    else echo "unknown kit: $k (atari-xl c64 cpc apple2 ql atari-st pc zx-spectrum amiga)" >&2; exit 1; fi
+  done
+fi
+
 GS="$BASE/retro-getting-started"   # get-kits.sh and get-workbench.sh
 
-SETUP=0; DESKTOP=0; LIST=0; WORKBENCH=0
+PROJECTS=0; SETUP=0; DESKTOP=0; LIST=0; WORKBENCH=0
 for a in "$@"; do
   case $a in
-    --setup) SETUP=1 ;; --desktop) DESKTOP=1 ;; --list) LIST=1 ;; --workbench) WORKBENCH=1 ;;
-    *) sed -n '2,24p' "$0"; exit 1 ;;
+    --setup) SETUP=1; PROJECTS=1 ;; --projects) PROJECTS=1 ;; --desktop) DESKTOP=1 ;; --list) LIST=1 ;; --workbench) WORKBENCH=1 ;;
+    *) sed -n '2,28p' "$0"; exit 1 ;;
   esac
 done
 
@@ -97,7 +112,7 @@ else
   echo "        Better: git clone https://github.com/$OWNER/coaching.git"
 fi
 
-is_kit() { case " $KIT_REPOS " in *" $1 "*) return 0 ;; esac; return 1; }
+is_kit() { case "$1" in development-kit-*) return 0 ;; esac; return 1; }
 
 clone_or_update() {   # $1 repository, $2 folder, $3 what for
   printf '  %-40s ' "../$2"
@@ -161,6 +176,8 @@ echo "$REPOS" | {
       if (cd "$BASE/$k" && $KSETUP); then ok="$ok setup:$k"
       else failed="$failed setup:$k"; fi
     done
+  fi
+  if [ $PROJECTS = 1 ]; then
     # NEON GRID (unit 8): its own Python environment with aiohttp, as in its README
     if [ -f "$BASE/neon-grid/server/requirements.txt" ]; then
       echo "== neon-grid (.venv)"
@@ -189,8 +206,10 @@ echo "$REPOS" | {
     echo "A kit setup stopped: usually it printed a 'sudo apt install ...' line - run that, then"
     echo "run tools/prepare.sh --setup again (finished parts are not built twice)." ;;
   esac
-  command -v ffmpeg >/dev/null || echo "Tip: sudo apt install ffmpeg  (the Atari kit's 'make shot' needs it)"
+  [ ! -d "$ATARI" ] || command -v ffmpeg >/dev/null || echo "Tip: sudo apt install ffmpeg  (the Atari kit's 'make shot' needs it)"
+  [ -z "$failed" ]
 }
+RESULT=$?
 
 if [ $WORKBENCH = 1 ]; then
   echo
@@ -201,7 +220,7 @@ if [ $WORKBENCH = 1 ]; then
     if [ -x "$BASE/start-workbench.sh" ]; then echo "Start it with:  $BASE/start-workbench.sh"
     else echo "Start it with:  code $BASE/my-first-project"; fi
   else
-    echo "  get-workbench.sh stopped: it printed what to do - then run tools/prepare.sh --workbench again"
+    echo "  get-workbench.sh stopped: it printed what to do - then run tools/prepare.sh --workbench again"; RESULT=1
   fi
 fi
 
@@ -223,3 +242,4 @@ fi
 
 echo
 echo "Start the course:  python3 $SELF/web/serve.py"
+exit $RESULT          # 1: something in "Failed" above
